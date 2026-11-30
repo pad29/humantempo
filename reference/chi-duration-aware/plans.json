@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "experiment": "chi-duration-aware",
+  "input_sha256": {
+    "manifest": "54f9e2908d45c78fa66b35d4c1ba2c63e40f3853dbd0fec9acda571e0fb5042d",
+    "main_study": "cff516ca5f8641040ceb5af5d8f1ee3215750378a30d6bf6ed93ab4579a454b7",
+    "trace_summary": "ed09cef13fabe577004b443aefe23c7515b1866c6ba62e754789d06301fd65c1",
+    "workload:dependent": "f4d5f8efc59cf9d41c1177aa542dcf0bd87b6c6c4fb4b7407af2097950b85a11",
+    "workload:independent": "d10339c4a3527041ea1a961a34b75afc883ea1ca0283af75651c11bf590cd5d2"
+  },
+  "first_forecast_seed": 2026112000,
+  "last_forecast_seed": 2026112255,
+  "forecast_draws_per_condition": 256,
+  "settings": {
+    "dependent-roomy-predictable": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 54.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 4.0,
+          "switches": 5.96875,
+          "longest_full_gap_minutes": 28.2578125
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 9,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 4.0,
+          "switches": 5.5234375,
+          "longest_full_gap_minutes": 42.81907552083333
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 9,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 4.0,
+          "switches": 5.5234375,
+          "longest_full_gap_minutes": 42.81907552083333
+        }
+      }
+    },
+    "dependent-roomy-uncertain": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 54.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.80859375,
+          "switches": 5.9375,
+          "longest_full_gap_minutes": 31.559830729166666
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 9,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.87890625,
+          "switches": 5.71875,
+          "longest_full_gap_minutes": 41.96536458333333
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 9,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.87890625,
+          "switches": 5.71875,
+          "longest_full_gap_minutes": 41.96536458333333
+        }
+      }
+    },
+    "dependent-tight-predictable": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 30.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.77734375,
+          "switches": 4.75,
+          "longest_full_gap_minutes": 29.25
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.77734375,
+          "switches": 4.75,
+          "longest_full_gap_minutes": 29.25
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 9,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.9921875,
+          "switches": 5.890625,
+          "longest_full_gap_minutes": 28.3125
+        }
+      }
+    },
+    "dependent-tight-uncertain": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 30.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.58203125,
+          "switches": 4.875,
+          "longest_full_gap_minutes": 30.445963541666668
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.58203125,
+          "switches": 4.875,
+          "longest_full_gap_minutes": 30.445963541666668
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 9,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.8046875,
+          "switches": 5.2734375,
+          "longest_full_gap_minutes": 32.22903645833333
+        }
+      }
+    },
+    "independent-roomy-predictable": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 54.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 4.0,
+          "switches": 5.1015625,
+          "longest_full_gap_minutes": 42.768229166666664
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 4.0,
+          "switches": 5.1015625,
+          "longest_full_gap_minutes": 42.768229166666664
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 2,
+        "plan": {
+          "priority": [
+            "explore",
+            "document",
+            "implement",
+            "specify"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 4.0,
+          "switches": 4.953125,
+          "longest_full_gap_minutes": 44.966471354166664
+        }
+      }
+    },
+    "independent-roomy-uncertain": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 54.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.87890625,
+          "switches": 5.296875,
+          "longest_full_gap_minutes": 41.63365885416667
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.87890625,
+          "switches": 5.296875,
+          "longest_full_gap_minutes": 41.63365885416667
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 11,
+        "plan": {
+          "priority": [
+            "document",
+            "implement",
+            "explore",
+            "specify"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.87890625,
+          "switches": 5.1171875,
+          "longest_full_gap_minutes": 43.408268229166666
+        }
+      }
+    },
+    "independent-tight-predictable": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 30.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.9921875,
+          "switches": 4.75,
+          "longest_full_gap_minutes": 29.25
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.9921875,
+          "switches": 4.75,
+          "longest_full_gap_minutes": 29.25
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.9921875,
+          "switches": 4.75,
+          "longest_full_gap_minutes": 29.25
+        }
+      }
+    },
+    "independent-tight-uncertain": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 30.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.8125,
+          "switches": 4.7890625,
+          "longest_full_gap_minutes": 31.621484375
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.8125,
+          "switches": 4.7890625,
+          "longest_full_gap_minutes": 31.621484375
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 3,
+        "plan": {
+          "priority": [
+            "explore",
+            "specify",
+            "document",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.82421875,
+          "switches": 5.296875,
+          "longest_full_gap_minutes": 34.33619791666667
+        }
+      }
+    }
+  }
+}

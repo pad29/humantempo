@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "iui-figure-3",
+  "time_unit": "minute",
+  "horizon": 90,
+  "workers": 1,
+  "tasks": [
+    {"id": "A", "release": 0, "acceptance_review": "accept-both"},
+    {"id": "B", "release": 0, "acceptance_review": "accept-both"}
+  ],
+  "stages": [
+    {"id": "A-work", "task": "A", "duration": 20},
+    {"id": "B-first-stage", "task": "B", "duration": 10},
+    {"id": "B-second-stage", "task": "B", "duration": 10, "after": ["approve-B"]}
+  ],
+  "reviews": [
+    {"id": "approve-B", "duration": 2, "ready_after": {"B": ["B-first-stage"]}},
+    {"id": "accept-both", "duration": 2, "ready_after": {"A": ["A-work"], "B": ["B-second-stage"]}}
+  ],
+  "windows": [
+    {"id": "window-10", "start": 10, "end": 12},
+    {"id": "window-30", "start": 30, "end": 32},
+    {"id": "window-40", "start": 40, "end": 42},
+    {"id": "window-60", "start": 60, "end": 62}
+  ],
+  "dispatch_orders": {
+    "A-first": ["A-work", "B-first-stage", "B-second-stage"],
+    "B-first": ["B-first-stage", "A-work", "B-second-stage"]
+  }
+}

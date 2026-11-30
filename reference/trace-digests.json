@@ -1,0 +1,18 @@
+{
+  "chi-main-study": {
+    "rows": 4098,
+    "decoded_sha256": "d6f3e3640069517c0ae10047a4d7e9de31f4f5c891e3f4c0ed5af0ae211b4494"
+  },
+  "chi-duration-aware": {
+    "rows": 4096,
+    "decoded_sha256": "43d359bebc629a536396b48659c3bd8757119611ea7fc4d234f56579dbb9c6b9"
+  },
+  "chi-intermediate-review": {
+    "rows": 1536,
+    "decoded_sha256": "5d76d1f7781d68fa38d8bb84cb018f869b529b2aad7a0e7570d17cb28a3b290c"
+  },
+  "chi-quota": {
+    "rows": 512,
+    "decoded_sha256": "144ba66ad9f9691cda9efbc7196fdb3092d254640f5a963f156f4da42c5dd29b"
+  }
+}

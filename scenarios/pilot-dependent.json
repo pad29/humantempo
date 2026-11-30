@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "pilot-dependent",
+  "time_unit": "minute",
+  "horizon": 90,
+  "workers": 2,
+  "tasks": [
+    {"id": "exploration", "release": 0, "acceptance_review": "accept-exploration"},
+    {"id": "documentation", "release": 0, "acceptance_review": "accept-documentation"},
+    {"id": "specification", "release": 0, "acceptance_review": "accept-specification"},
+    {"id": "implementation", "release": 0, "acceptance_review": "accept-implementation"}
+  ],
+  "stages": [
+    {"id": "explore", "task": "exploration", "duration": 13},
+    {"id": "document", "task": "documentation", "duration": 26},
+    {"id": "specify", "task": "specification", "duration": 9},
+    {"id": "implement", "task": "implementation", "duration": 12, "after": ["accept-specification"]}
+  ],
+  "reviews": [
+    {"id": "accept-exploration", "duration": 2, "ready_after": {"exploration": ["explore"]}},
+    {"id": "accept-documentation", "duration": 2, "ready_after": {"documentation": ["document"]}},
+    {"id": "accept-specification", "duration": 2, "ready_after": {"specification": ["specify"]}},
+    {"id": "accept-implementation", "duration": 2, "ready_after": {"implementation": ["implement"]}}
+  ],
+  "windows": [
+    {"id": "first", "start": 10, "end": 18},
+    {"id": "second", "start": 30, "end": 38},
+    {"id": "third", "start": 60, "end": 68}
+  ]
+}

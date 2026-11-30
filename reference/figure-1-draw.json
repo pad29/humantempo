@@ -1,0 +1,1338 @@
+{
+  "setting": "early",
+  "seed": 2026116002,
+  "realized_stage_seconds": {
+    "explore": 647,
+    "document": 959,
+    "specify": 1127,
+    "implement": 117,
+    "implement-continue": 233
+  },
+  "outcomes": {
+    "batching": {
+      "switches": 10,
+      "longest_pending_gap_minutes": 25.05,
+      "longest_full_gap_minutes": 29.0,
+      "goals_accepted": 4,
+      "incomplete_run": 0,
+      "missed_goal_deadlines": 0,
+      "review_minutes": 8.0,
+      "worker_minutes": 51.38333333333333,
+      "human_input_wait_task_minutes": 32.03333333333333,
+      "completion_capped_minutes": 61.0,
+      "completion_if_complete_minutes": 61.0,
+      "off_window_deliveries": 0,
+      "unattended_windows": 0,
+      "pending_fit_15m": 1,
+      "pending_fit_30m": 0,
+      "pending_fit_60m": 0,
+      "full_fit_15m": 1,
+      "full_fit_30m": 0,
+      "full_fit_60m": 0
+    },
+    "point_forecast": {
+      "switches": 6,
+      "longest_pending_gap_minutes": 25.0,
+      "longest_full_gap_minutes": 29.0,
+      "goals_accepted": 4,
+      "incomplete_run": 0,
+      "missed_goal_deadlines": 0,
+      "review_minutes": 8.0,
+      "worker_minutes": 51.38333333333333,
+      "human_input_wait_task_minutes": 58.833333333333336,
+      "completion_capped_minutes": 61.0,
+      "completion_if_complete_minutes": 61.0,
+      "off_window_deliveries": 0,
+      "unattended_windows": 0,
+      "pending_fit_15m": 1,
+      "pending_fit_30m": 0,
+      "pending_fit_60m": 0,
+      "full_fit_15m": 1,
+      "full_fit_30m": 0,
+      "full_fit_60m": 0
+    },
+    "duration_aware": {
+      "switches": 6,
+      "longest_pending_gap_minutes": 25.0,
+      "longest_full_gap_minutes": 29.0,
+      "goals_accepted": 4,
+      "incomplete_run": 0,
+      "missed_goal_deadlines": 0,
+      "review_minutes": 8.0,
+      "worker_minutes": 51.38333333333333,
+      "human_input_wait_task_minutes": 58.833333333333336,
+      "completion_capped_minutes": 61.0,
+      "completion_if_complete_minutes": 61.0,
+      "off_window_deliveries": 0,
+      "unattended_windows": 0,
+      "pending_fit_15m": 1,
+      "pending_fit_30m": 0,
+      "pending_fit_60m": 0,
+      "full_fit_15m": 1,
+      "full_fit_30m": 0,
+      "full_fit_60m": 0
+    }
+  },
+  "runs": {
+    "batching": {
+      "delivery": "batching",
+      "off_window_deliveries": 0,
+      "metrics": {
+        "review_intervals": [
+          [
+            647,
+            767
+          ],
+          [
+            959,
+            1079
+          ],
+          [
+            1800,
+            1920
+          ],
+          [
+            2037,
+            2097
+          ],
+          [
+            3600,
+            3660
+          ]
+        ],
+        "switch_count": 10,
+        "review_time": 480,
+        "longest_gap": 1740,
+        "longest_gap_pending": 1503,
+        "human_input_wait": 1922,
+        "human_input_wait_by_task": {
+          "exploration": 120,
+          "documentation": 120,
+          "specification": 146,
+          "implementation": 1536
+        },
+        "worker_time": 3083,
+        "accepted_at": {
+          "exploration": 767,
+          "documentation": 1079,
+          "specification": 1920,
+          "implementation": 3660
+        },
+        "all_accepted_at": 3660,
+        "unfinished_tasks": [],
+        "missed_windows": []
+      },
+      "events": [
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "exploration"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "documentation"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "specification"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "implementation"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "exploration",
+          "stage_id": "explore"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "documentation",
+          "stage_id": "document"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "specification",
+          "stage_id": "specify"
+        },
+        {
+          "kind": "stage_started",
+          "time": 0,
+          "task_id": "exploration",
+          "stage_id": "explore",
+          "worker": 1
+        },
+        {
+          "kind": "stage_started",
+          "time": 0,
+          "task_id": "documentation",
+          "stage_id": "document",
+          "worker": 2
+        },
+        {
+          "kind": "window_opened",
+          "time": 600,
+          "window_id": "first",
+          "missed": false
+        },
+        {
+          "kind": "stage_completed",
+          "time": 647,
+          "task_id": "exploration",
+          "stage_id": "explore",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 647,
+          "task_id": "exploration",
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "review_ready",
+          "time": 647,
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "review_delivered",
+          "time": 647,
+          "review_id": "accept-exploration",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 647,
+          "review_id": "accept-exploration",
+          "window_id": "first"
+        },
+        {
+          "kind": "stage_started",
+          "time": 647,
+          "task_id": "specification",
+          "stage_id": "specify",
+          "worker": 1
+        },
+        {
+          "kind": "review_completed",
+          "time": 767,
+          "review_id": "accept-exploration",
+          "window_id": "first"
+        },
+        {
+          "kind": "review_approved",
+          "time": 767,
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 767,
+          "task_id": "exploration",
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 959,
+          "task_id": "documentation",
+          "stage_id": "document",
+          "worker": 2
+        },
+        {
+          "kind": "task_held",
+          "time": 959,
+          "task_id": "documentation",
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "review_ready",
+          "time": 959,
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "review_delivered",
+          "time": 959,
+          "review_id": "accept-documentation",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 959,
+          "review_id": "accept-documentation",
+          "window_id": "first"
+        },
+        {
+          "kind": "review_completed",
+          "time": 1079,
+          "review_id": "accept-documentation",
+          "window_id": "first"
+        },
+        {
+          "kind": "review_approved",
+          "time": 1079,
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 1079,
+          "task_id": "documentation",
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "window_closed",
+          "time": 1080,
+          "window_id": "first"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 1774,
+          "task_id": "specification",
+          "stage_id": "specify",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 1774,
+          "task_id": "specification",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "review_ready",
+          "time": 1774,
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_held",
+          "time": 1774,
+          "task_id": "implementation",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "window_opened",
+          "time": 1800,
+          "window_id": "second",
+          "missed": false
+        },
+        {
+          "kind": "review_delivered",
+          "time": 1800,
+          "review_id": "accept-specification",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 1800,
+          "review_id": "accept-specification",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_completed",
+          "time": 1920,
+          "review_id": "accept-specification",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 1920,
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 1920,
+          "task_id": "specification",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_resumed",
+          "time": 1920,
+          "task_id": "implementation",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 1920,
+          "task_id": "implementation",
+          "stage_id": "implement"
+        },
+        {
+          "kind": "stage_started",
+          "time": 1920,
+          "task_id": "implementation",
+          "stage_id": "implement",
+          "worker": 1
+        },
+        {
+          "kind": "stage_completed",
+          "time": 2037,
+          "task_id": "implementation",
+          "stage_id": "implement",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 2037,
+          "task_id": "implementation",
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "review_ready",
+          "time": 2037,
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "review_delivered",
+          "time": 2037,
+          "review_id": "review-implementation-checkpoint",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 2037,
+          "review_id": "review-implementation-checkpoint",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_completed",
+          "time": 2097,
+          "review_id": "review-implementation-checkpoint",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 2097,
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "task_resumed",
+          "time": 2097,
+          "task_id": "implementation",
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 2097,
+          "task_id": "implementation",
+          "stage_id": "implement-continue"
+        },
+        {
+          "kind": "stage_started",
+          "time": 2097,
+          "task_id": "implementation",
+          "stage_id": "implement-continue",
+          "worker": 1
+        },
+        {
+          "kind": "window_closed",
+          "time": 2280,
+          "window_id": "second"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 2330,
+          "task_id": "implementation",
+          "stage_id": "implement-continue",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 2330,
+          "task_id": "implementation",
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "review_ready",
+          "time": 2330,
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "window_opened",
+          "time": 3600,
+          "window_id": "third",
+          "missed": false
+        },
+        {
+          "kind": "review_delivered",
+          "time": 3600,
+          "review_id": "accept-implementation",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 3600,
+          "review_id": "accept-implementation",
+          "window_id": "third"
+        },
+        {
+          "kind": "review_completed",
+          "time": 3660,
+          "review_id": "accept-implementation",
+          "window_id": "third"
+        },
+        {
+          "kind": "review_approved",
+          "time": 3660,
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 3660,
+          "task_id": "implementation",
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "window_closed",
+          "time": 4080,
+          "window_id": "third"
+        },
+        {
+          "kind": "run_ended",
+          "time": 5400
+        }
+      ]
+    },
+    "point_forecast": {
+      "delivery": "batching",
+      "off_window_deliveries": 0,
+      "metrics": {
+        "review_intervals": [
+          [
+            959,
+            1079
+          ],
+          [
+            1800,
+            1920
+          ],
+          [
+            1920,
+            2040
+          ],
+          [
+            2040,
+            2100
+          ],
+          [
+            3600,
+            3660
+          ]
+        ],
+        "switch_count": 6,
+        "review_time": 480,
+        "longest_gap": 1740,
+        "longest_gap_pending": 1500,
+        "human_input_wait": 3530,
+        "human_input_wait_by_task": {
+          "exploration": 434,
+          "documentation": 120,
+          "specification": 793,
+          "implementation": 2183
+        },
+        "worker_time": 3083,
+        "accepted_at": {
+          "documentation": 1079,
+          "specification": 1920,
+          "exploration": 2040,
+          "implementation": 3660
+        },
+        "all_accepted_at": 3660,
+        "unfinished_tasks": [],
+        "missed_windows": []
+      },
+      "events": [
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "exploration"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "documentation"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "specification"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "implementation"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "exploration",
+          "stage_id": "explore"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "documentation",
+          "stage_id": "document"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "specification",
+          "stage_id": "specify"
+        },
+        {
+          "kind": "stage_started",
+          "time": 0,
+          "task_id": "documentation",
+          "stage_id": "document",
+          "worker": 1
+        },
+        {
+          "kind": "stage_started",
+          "time": 0,
+          "task_id": "specification",
+          "stage_id": "specify",
+          "worker": 2
+        },
+        {
+          "kind": "window_opened",
+          "time": 600,
+          "window_id": "first",
+          "missed": false
+        },
+        {
+          "kind": "stage_completed",
+          "time": 959,
+          "task_id": "documentation",
+          "stage_id": "document",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 959,
+          "task_id": "documentation",
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "review_ready",
+          "time": 959,
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "review_delivered",
+          "time": 959,
+          "review_id": "accept-documentation",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 959,
+          "review_id": "accept-documentation",
+          "window_id": "first"
+        },
+        {
+          "kind": "stage_started",
+          "time": 959,
+          "task_id": "exploration",
+          "stage_id": "explore",
+          "worker": 1
+        },
+        {
+          "kind": "review_completed",
+          "time": 1079,
+          "review_id": "accept-documentation",
+          "window_id": "first"
+        },
+        {
+          "kind": "review_approved",
+          "time": 1079,
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 1079,
+          "task_id": "documentation",
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "window_closed",
+          "time": 1080,
+          "window_id": "first"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 1127,
+          "task_id": "specification",
+          "stage_id": "specify",
+          "worker": 2
+        },
+        {
+          "kind": "task_held",
+          "time": 1127,
+          "task_id": "specification",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "review_ready",
+          "time": 1127,
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_held",
+          "time": 1127,
+          "task_id": "implementation",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 1606,
+          "task_id": "exploration",
+          "stage_id": "explore",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 1606,
+          "task_id": "exploration",
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "review_ready",
+          "time": 1606,
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "window_opened",
+          "time": 1800,
+          "window_id": "second",
+          "missed": false
+        },
+        {
+          "kind": "review_delivered",
+          "time": 1800,
+          "review_id": "accept-specification",
+          "in_window": true
+        },
+        {
+          "kind": "review_delivered",
+          "time": 1800,
+          "review_id": "accept-exploration",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 1800,
+          "review_id": "accept-specification",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_completed",
+          "time": 1920,
+          "review_id": "accept-specification",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 1920,
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 1920,
+          "task_id": "specification",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_resumed",
+          "time": 1920,
+          "task_id": "implementation",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 1920,
+          "task_id": "implementation",
+          "stage_id": "implement"
+        },
+        {
+          "kind": "review_started",
+          "time": 1920,
+          "review_id": "accept-exploration",
+          "window_id": "second"
+        },
+        {
+          "kind": "stage_started",
+          "time": 1920,
+          "task_id": "implementation",
+          "stage_id": "implement",
+          "worker": 1
+        },
+        {
+          "kind": "stage_completed",
+          "time": 2037,
+          "task_id": "implementation",
+          "stage_id": "implement",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 2037,
+          "task_id": "implementation",
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "review_ready",
+          "time": 2037,
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "review_delivered",
+          "time": 2037,
+          "review_id": "review-implementation-checkpoint",
+          "in_window": true
+        },
+        {
+          "kind": "review_completed",
+          "time": 2040,
+          "review_id": "accept-exploration",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 2040,
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 2040,
+          "task_id": "exploration",
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "review_started",
+          "time": 2040,
+          "review_id": "review-implementation-checkpoint",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_completed",
+          "time": 2100,
+          "review_id": "review-implementation-checkpoint",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 2100,
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "task_resumed",
+          "time": 2100,
+          "task_id": "implementation",
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 2100,
+          "task_id": "implementation",
+          "stage_id": "implement-continue"
+        },
+        {
+          "kind": "stage_started",
+          "time": 2100,
+          "task_id": "implementation",
+          "stage_id": "implement-continue",
+          "worker": 1
+        },
+        {
+          "kind": "window_closed",
+          "time": 2280,
+          "window_id": "second"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 2333,
+          "task_id": "implementation",
+          "stage_id": "implement-continue",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 2333,
+          "task_id": "implementation",
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "review_ready",
+          "time": 2333,
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "window_opened",
+          "time": 3600,
+          "window_id": "third",
+          "missed": false
+        },
+        {
+          "kind": "review_delivered",
+          "time": 3600,
+          "review_id": "accept-implementation",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 3600,
+          "review_id": "accept-implementation",
+          "window_id": "third"
+        },
+        {
+          "kind": "review_completed",
+          "time": 3660,
+          "review_id": "accept-implementation",
+          "window_id": "third"
+        },
+        {
+          "kind": "review_approved",
+          "time": 3660,
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 3660,
+          "task_id": "implementation",
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "window_closed",
+          "time": 4080,
+          "window_id": "third"
+        },
+        {
+          "kind": "run_ended",
+          "time": 5400
+        }
+      ]
+    },
+    "duration_aware": {
+      "delivery": "batching",
+      "off_window_deliveries": 0,
+      "metrics": {
+        "review_intervals": [
+          [
+            959,
+            1079
+          ],
+          [
+            1800,
+            1920
+          ],
+          [
+            1920,
+            2040
+          ],
+          [
+            2040,
+            2100
+          ],
+          [
+            3600,
+            3660
+          ]
+        ],
+        "switch_count": 6,
+        "review_time": 480,
+        "longest_gap": 1740,
+        "longest_gap_pending": 1500,
+        "human_input_wait": 3530,
+        "human_input_wait_by_task": {
+          "exploration": 434,
+          "documentation": 120,
+          "specification": 793,
+          "implementation": 2183
+        },
+        "worker_time": 3083,
+        "accepted_at": {
+          "documentation": 1079,
+          "specification": 1920,
+          "exploration": 2040,
+          "implementation": 3660
+        },
+        "all_accepted_at": 3660,
+        "unfinished_tasks": [],
+        "missed_windows": []
+      },
+      "events": [
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "exploration"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "documentation"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "specification"
+        },
+        {
+          "kind": "task_authorized",
+          "time": 0,
+          "task_id": "implementation"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "exploration",
+          "stage_id": "explore"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "documentation",
+          "stage_id": "document"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 0,
+          "task_id": "specification",
+          "stage_id": "specify"
+        },
+        {
+          "kind": "stage_started",
+          "time": 0,
+          "task_id": "documentation",
+          "stage_id": "document",
+          "worker": 1
+        },
+        {
+          "kind": "stage_started",
+          "time": 0,
+          "task_id": "specification",
+          "stage_id": "specify",
+          "worker": 2
+        },
+        {
+          "kind": "window_opened",
+          "time": 600,
+          "window_id": "first",
+          "missed": false
+        },
+        {
+          "kind": "stage_completed",
+          "time": 959,
+          "task_id": "documentation",
+          "stage_id": "document",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 959,
+          "task_id": "documentation",
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "review_ready",
+          "time": 959,
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "review_delivered",
+          "time": 959,
+          "review_id": "accept-documentation",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 959,
+          "review_id": "accept-documentation",
+          "window_id": "first"
+        },
+        {
+          "kind": "stage_started",
+          "time": 959,
+          "task_id": "exploration",
+          "stage_id": "explore",
+          "worker": 1
+        },
+        {
+          "kind": "review_completed",
+          "time": 1079,
+          "review_id": "accept-documentation",
+          "window_id": "first"
+        },
+        {
+          "kind": "review_approved",
+          "time": 1079,
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 1079,
+          "task_id": "documentation",
+          "review_id": "accept-documentation"
+        },
+        {
+          "kind": "window_closed",
+          "time": 1080,
+          "window_id": "first"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 1127,
+          "task_id": "specification",
+          "stage_id": "specify",
+          "worker": 2
+        },
+        {
+          "kind": "task_held",
+          "time": 1127,
+          "task_id": "specification",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "review_ready",
+          "time": 1127,
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_held",
+          "time": 1127,
+          "task_id": "implementation",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 1606,
+          "task_id": "exploration",
+          "stage_id": "explore",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 1606,
+          "task_id": "exploration",
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "review_ready",
+          "time": 1606,
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "window_opened",
+          "time": 1800,
+          "window_id": "second",
+          "missed": false
+        },
+        {
+          "kind": "review_delivered",
+          "time": 1800,
+          "review_id": "accept-specification",
+          "in_window": true
+        },
+        {
+          "kind": "review_delivered",
+          "time": 1800,
+          "review_id": "accept-exploration",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 1800,
+          "review_id": "accept-specification",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_completed",
+          "time": 1920,
+          "review_id": "accept-specification",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 1920,
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 1920,
+          "task_id": "specification",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "task_resumed",
+          "time": 1920,
+          "task_id": "implementation",
+          "review_id": "accept-specification"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 1920,
+          "task_id": "implementation",
+          "stage_id": "implement"
+        },
+        {
+          "kind": "review_started",
+          "time": 1920,
+          "review_id": "accept-exploration",
+          "window_id": "second"
+        },
+        {
+          "kind": "stage_started",
+          "time": 1920,
+          "task_id": "implementation",
+          "stage_id": "implement",
+          "worker": 1
+        },
+        {
+          "kind": "stage_completed",
+          "time": 2037,
+          "task_id": "implementation",
+          "stage_id": "implement",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 2037,
+          "task_id": "implementation",
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "review_ready",
+          "time": 2037,
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "review_delivered",
+          "time": 2037,
+          "review_id": "review-implementation-checkpoint",
+          "in_window": true
+        },
+        {
+          "kind": "review_completed",
+          "time": 2040,
+          "review_id": "accept-exploration",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 2040,
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 2040,
+          "task_id": "exploration",
+          "review_id": "accept-exploration"
+        },
+        {
+          "kind": "review_started",
+          "time": 2040,
+          "review_id": "review-implementation-checkpoint",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_completed",
+          "time": 2100,
+          "review_id": "review-implementation-checkpoint",
+          "window_id": "second"
+        },
+        {
+          "kind": "review_approved",
+          "time": 2100,
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "task_resumed",
+          "time": 2100,
+          "task_id": "implementation",
+          "review_id": "review-implementation-checkpoint"
+        },
+        {
+          "kind": "stage_ready",
+          "time": 2100,
+          "task_id": "implementation",
+          "stage_id": "implement-continue"
+        },
+        {
+          "kind": "stage_started",
+          "time": 2100,
+          "task_id": "implementation",
+          "stage_id": "implement-continue",
+          "worker": 1
+        },
+        {
+          "kind": "window_closed",
+          "time": 2280,
+          "window_id": "second"
+        },
+        {
+          "kind": "stage_completed",
+          "time": 2333,
+          "task_id": "implementation",
+          "stage_id": "implement-continue",
+          "worker": 1
+        },
+        {
+          "kind": "task_held",
+          "time": 2333,
+          "task_id": "implementation",
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "review_ready",
+          "time": 2333,
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "window_opened",
+          "time": 3600,
+          "window_id": "third",
+          "missed": false
+        },
+        {
+          "kind": "review_delivered",
+          "time": 3600,
+          "review_id": "accept-implementation",
+          "in_window": true
+        },
+        {
+          "kind": "review_started",
+          "time": 3600,
+          "review_id": "accept-implementation",
+          "window_id": "third"
+        },
+        {
+          "kind": "review_completed",
+          "time": 3660,
+          "review_id": "accept-implementation",
+          "window_id": "third"
+        },
+        {
+          "kind": "review_approved",
+          "time": 3660,
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "task_accepted",
+          "time": 3660,
+          "task_id": "implementation",
+          "review_id": "accept-implementation"
+        },
+        {
+          "kind": "window_closed",
+          "time": 4080,
+          "window_id": "third"
+        },
+        {
+          "kind": "run_ended",
+          "time": 5400
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "chi-duration-aware",
+  "main_study": "chi-main-study.json",
+  "first_forecast_seed": 2026112000,
+  "forecast_draws": 256,
+  "first_evaluation_seed": 2026113000,
+  "evaluation_draws": 512
+}

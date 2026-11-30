@@ -1,0 +1,2 @@
+# Preserve bytes for the frozen inputs and for the release manifest.
+* -text

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "maple-room-comparison",
+  "title": "Prepare the Maple Room for visitors",
+  "time_unit": "second",
+  "horizon": 360,
+  "workers": 1,
+  "task_names": {"hours": "Check opening hours", "seats": "Count seats", "sign": "Draft sign"},
+  "tasks": [
+    {"id": "hours", "release": 0, "acceptance_review": "accept-hours"},
+    {"id": "seats", "release": 0, "acceptance_review": "accept-seats"},
+    {"id": "sign", "release": 0, "acceptance_review": "accept-sign"}
+  ],
+  "stages": [
+    {"id": "hours", "task": "hours", "duration": 65},
+    {"id": "seats", "task": "seats", "duration": 25},
+    {"id": "sign", "task": "sign", "duration": 20, "after": ["accept-seats"]}
+  ],
+  "reviews": [
+    {"id": "accept-hours", "duration": 3, "ready_after": {"hours": ["hours"]}},
+    {"id": "accept-seats", "duration": 3, "ready_after": {"seats": ["seats"]}},
+    {"id": "accept-sign", "duration": 3, "ready_after": {"sign": ["sign"]}}
+  ],
+  "windows": [
+    {"id": "first", "start": 35, "end": 85},
+    {"id": "second", "start": 150, "end": 230}
+  ],
+  "dispatch_orders": {"baseline": ["hours", "seats", "sign"]}
+}

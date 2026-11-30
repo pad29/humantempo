@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "chi-intermediate-review",
+  "duration_study": "chi-duration-aware.json",
+  "reference_condition": "dependent-roomy-uncertain",
+  "implementation_stage": "implement",
+  "continuation_stage": "implement-continue",
+  "checkpoint_review": "review-implementation-checkpoint",
+  "checkpoint_seconds": 60,
+  "checkpoint_positions": {"early": [1, 3], "late": [2, 3]},
+  "first_forecast_seed": 2026115000,
+  "forecast_draws": 256,
+  "first_evaluation_seed": 2026116000,
+  "evaluation_draws": 512
+}

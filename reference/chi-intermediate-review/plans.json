@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "experiment": "chi-intermediate-review",
+  "input_sha256": {
+    "manifest": "ba969b4d32145bf6d514d41ac0c59944a2cf24a1ee721babfe71fa3940c96be4",
+    "main_study": "cff516ca5f8641040ceb5af5d8f1ee3215750378a30d6bf6ed93ab4579a454b7",
+    "trace_summary": "ed09cef13fabe577004b443aefe23c7515b1866c6ba62e754789d06301fd65c1",
+    "workload:dependent": "f4d5f8efc59cf9d41c1177aa542dcf0bd87b6c6c4fb4b7407af2097950b85a11",
+    "workload:independent": "d10339c4a3527041ea1a961a34b75afc883ea1ca0283af75651c11bf590cd5d2",
+    "duration_study": "54f9e2908d45c78fa66b35d4c1ba2c63e40f3853dbd0fec9acda571e0fb5042d"
+  },
+  "first_forecast_seed": 2026115000,
+  "last_forecast_seed": 2026115255,
+  "forecast_draws_per_condition": 256,
+  "settings": {
+    "reference": {
+      "candidates_evaluated": 121,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 4.0,
+        "longest_full_gap_minutes": 54.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.890625,
+          "switches": 5.9609375,
+          "longest_full_gap_minutes": 32.841731770833334
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 9,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.91796875,
+          "switches": 5.625,
+          "longest_full_gap_minutes": 41.9052734375
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 25,
+        "plan": {
+          "priority": [
+            "explore",
+            "document",
+            "specify",
+            "implement"
+          ],
+          "not_before": {
+            "explore": 600
+          }
+        },
+        "forecast_score": {
+          "goals_accepted": 3.91796875,
+          "switches": 5.59375,
+          "longest_full_gap_minutes": 40.9185546875
+        }
+      }
+    },
+    "early": {
+      "candidates_evaluated": 721,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 6.0,
+        "longest_full_gap_minutes": 29.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.49609375,
+          "switches": 7.046875,
+          "longest_full_gap_minutes": 30.208333333333332
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 31,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement",
+            "implement-continue"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.8828125,
+          "switches": 6.625,
+          "longest_full_gap_minutes": 32.742838541666664
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 31,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement",
+            "implement-continue"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.8828125,
+          "switches": 6.625,
+          "longest_full_gap_minutes": 32.742838541666664
+        }
+      }
+    },
+    "late": {
+      "candidates_evaluated": 721,
+      "point_forecast_on_medians": {
+        "goals_accepted": 4.0,
+        "switches": 6.0,
+        "longest_full_gap_minutes": 29.0
+      },
+      "batching": {
+        "candidate_index": 0,
+        "plan": null,
+        "forecast_score": {
+          "goals_accepted": 3.69140625,
+          "switches": 7.4453125,
+          "longest_full_gap_minutes": 31.2408203125
+        }
+      },
+      "point_forecast": {
+        "candidate_index": 31,
+        "plan": {
+          "priority": [
+            "document",
+            "specify",
+            "explore",
+            "implement",
+            "implement-continue"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.828125,
+          "switches": 6.90625,
+          "longest_full_gap_minutes": 36.28444010416667
+        }
+      },
+      "duration_aware": {
+        "candidate_index": 7,
+        "plan": {
+          "priority": [
+            "explore",
+            "specify",
+            "document",
+            "implement",
+            "implement-continue"
+          ],
+          "not_before": {}
+        },
+        "forecast_score": {
+          "goals_accepted": 3.83984375,
+          "switches": 7.3671875,
+          "longest_full_gap_minutes": 38.630078125
+        }
+      }
+    }
+  }
+}

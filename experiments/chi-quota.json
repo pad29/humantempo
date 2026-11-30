@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "chi-quota",
+  "main_study": "chi-main-study.json",
+  "workload": "dependent",
+  "review_capacity": "roomy",
+  "duration_level": "uncertain",
+  "dispatch_priority": ["document", "specify", "explore", "implement"],
+  "first_evaluation_seed": 2026114000,
+  "replicates": 512,
+  "allowance": {"ample": 8, "scarce": 5},
+  "reset_minutes": [40],
+  "worker_costs": {"explore": 1, "document": 2, "specify": 2, "implement": 2},
+  "review_costs": {
+    "accept-exploration": 0,
+    "accept-documentation": 0,
+    "accept-specification": 1,
+    "accept-implementation": 0
+  }
+}

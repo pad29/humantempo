@@ -1,0 +1,78 @@
+{
+  "batching": {
+    "reviews_seconds": [
+      {
+        "id": "accept-exploration",
+        "start": 647,
+        "end": 767
+      },
+      {
+        "id": "accept-documentation",
+        "start": 959,
+        "end": 1079
+      },
+      {
+        "id": "accept-specification",
+        "start": 1800,
+        "end": 1920
+      },
+      {
+        "id": "review-implementation-checkpoint",
+        "start": 2037,
+        "end": 2097
+      },
+      {
+        "id": "accept-implementation",
+        "start": 3600,
+        "end": 3660
+      }
+    ],
+    "accepted": {
+      "exploration": 767,
+      "documentation": 1079,
+      "specification": 1920,
+      "implementation": 3660
+    },
+    "worker_seconds": 3083,
+    "active_review_seconds": 480,
+    "switches": 10
+  },
+  "point_forecast": {
+    "reviews_seconds": [
+      {
+        "id": "accept-documentation",
+        "start": 959,
+        "end": 1079
+      },
+      {
+        "id": "accept-specification",
+        "start": 1800,
+        "end": 1920
+      },
+      {
+        "id": "accept-exploration",
+        "start": 1920,
+        "end": 2040
+      },
+      {
+        "id": "review-implementation-checkpoint",
+        "start": 2040,
+        "end": 2100
+      },
+      {
+        "id": "accept-implementation",
+        "start": 3600,
+        "end": 3660
+      }
+    ],
+    "accepted": {
+      "documentation": 1079,
+      "specification": 1920,
+      "exploration": 2040,
+      "implementation": 3660
+    },
+    "worker_seconds": 3083,
+    "active_review_seconds": 480,
+    "switches": 6
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "release": "https://github.com/Azure/AzurePublicDataset/releases/tag/ghcp-coding-agent-2026",
+  "archive": "date.2026-06-01.tar.gz",
+  "shard": "date=2026-06-01/shard-0000.jsonl.gz",
+  "shard_sha256": "8004cdf1382a699590d96be4bcbb919213e56781d6fed2c21dc9d476ee82e205",
+  "sessions": 500,
+  "turns": 1982,
+  "excluded_turns": {
+    "missing_user_start_or_successful_final_call": 294,
+    "no_model_calls": 2
+  },
+  "unit": "seconds",
+  "cohorts": {
+    "all": {
+      "sessions": 348,
+      "elapsed": {
+        "n": 1686,
+        "p50": 48.237,
+        "p90": 393.284
+      },
+      "model_busy": {
+        "n": 1686,
+        "p50": 30.717,
+        "p90": 146.871
+      },
+      "tool_busy": {
+        "n": 1686,
+        "p50": 2.06,
+        "p90": 83.514
+      },
+      "model_or_tool_busy": {
+        "n": 1686,
+        "p50": 36.339,
+        "p90": 214.698
+      }
+    },
+    "edit": {
+      "sessions": 226,
+      "elapsed": {
+        "n": 729,
+        "p50": 87.019,
+        "p90": 483.07
+      },
+      "model_busy": {
+        "n": 729,
+        "p50": 45.698,
+        "p90": 180.793
+      },
+      "tool_busy": {
+        "n": 729,
+        "p50": 8.699,
+        "p90": 101.623
+      },
+      "model_or_tool_busy": {
+        "n": 729,
+        "p50": 57.603,
+        "p90": 239.249
+      }
+    },
+    "exploration_planning": {
+      "sessions": 85,
+      "elapsed": {
+        "n": 160,
+        "p50": 48.845,
+        "p90": 128.905
+      },
+      "model_busy": {
+        "n": 160,
+        "p50": 31.607,
+        "p90": 76.324
+      },
+      "tool_busy": {
+        "n": 160,
+        "p50": 1.817,
+        "p90": 16.545
+      },
+      "model_or_tool_busy": {
+        "n": 160,
+        "p50": 33.776,
+        "p90": 86.277
+      }
+    },
+    "retry_proxy": {
+      "sessions": 79,
+      "elapsed": {
+        "n": 119,
+        "p50": 244.217,
+        "p90": 1360.498
+      },
+      "model_busy": {
+        "n": 119,
+        "p50": 111.681,
+        "p90": 330.053
+      },
+      "tool_busy": {
+        "n": 119,
+        "p50": 43.069,
+        "p90": 238.456
+      },
+      "model_or_tool_busy": {
+        "n": 119,
+        "p50": 157.699,
+        "p90": 658.973
+      }
+    },
+    "unclassified": {
+      "sessions": 181,
+      "elapsed": {
+        "n": 660,
+        "p50": 17.977,
+        "p90": 160.561
+      },
+      "model_busy": {
+        "n": 660,
+        "p50": 16.163,
+        "p90": 53.301
+      },
+      "tool_busy": {
+        "n": 660,
+        "p50": 0.0,
+        "p90": 24.275
+      },
+      "model_or_tool_busy": {
+        "n": 660,
+        "p50": 17.348,
+        "p90": 84.029
+      }
+    },
+    "verification": {
+      "sessions": 12,
+      "elapsed": {
+        "n": 18,
+        "p50": 334.34,
+        "p90": 3650.418
+      },
+      "model_busy": {
+        "n": 18,
+        "p50": 31.191,
+        "p90": 87.886
+      },
+      "tool_busy": {
+        "n": 18,
+        "p50": 9.199,
+        "p90": 375.347
+      },
+      "model_or_tool_busy": {
+        "n": 18,
+        "p50": 42.946,
+        "p90": 415.073
+      }
+    }
+  },
+  "positive_interturn_gap": {
+    "n": 1222,
+    "p50": 162.197,
+    "p90": 1869.033
+  },
+  "audit_examples": {
+    "edit": {
+      "session_line": 2,
+      "turn": 1
+    },
+    "exploration_planning": {
+      "session_line": 4,
+      "turn": 1
+    },
+    "retry_proxy": {
+      "session_line": 5,
+      "turn": 4
+    },
+    "verification": {
+      "session_line": 107,
+      "turn": 6
+    }
+  }
+}

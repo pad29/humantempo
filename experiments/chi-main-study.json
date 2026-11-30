@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "chi-main-study",
+  "workloads": {
+    "dependent": "../scenarios/pilot-dependent.json",
+    "independent": "../scenarios/pilot-independent.json"
+  },
+  "window_minutes": {"roomy": 8, "tight": 4},
+  "spread_transfer": {"predictable": 0.25, "uncertain": 0.5},
+  "trace_summary": "../calibration/copilot-timing-summary.json",
+  "stage_archetypes": {
+    "explore": "exploration_planning",
+    "document": "all",
+    "specify": "exploration_planning",
+    "implement": "edit"
+  },
+  "baseline_order": "default",
+  "defer_until_minutes": [10],
+  "first_evaluation_seed": 2026111000,
+  "replicates": 512,
+  "activity_clock_minutes": [0, 90],
+  "activity_durations_minutes": [15, 30, 60],
+  "meaningful_activity_minutes": 30,
+  "meaningful_switch_reduction": 2,
+  "hindsight_draws_per_cell": 8,
+  "stress_cases": [
+    {"id": "overload", "workload": "dependent", "window_minutes": 2, "missed_windows": []},
+    {"id": "missed-second-window", "workload": "dependent", "window_minutes": 8, "missed_windows": ["second"]}
+  ]
+}

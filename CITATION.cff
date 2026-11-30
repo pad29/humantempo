@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this source version when using the HumanTempo skill or simulator."
+type: software
+title: "HumanTempo: Coordinating AI Agent Work Around Human Availability"
+authors:
+  - family-names: Dmitriev
+    given-names: Pavel
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/pad29/humantempo"

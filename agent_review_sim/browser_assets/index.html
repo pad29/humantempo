@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HumanTempo · Scheduling example</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the example</a>
+  <header class="masthead">
+    <div class="frame brand-row">
+      <div class="brand-block">
+        <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div class="brand">HumanTempo</div>
+        <em class="tagline">AI work, coordinated around your day.</em>
+      </div>
+      <span class="simulation-label">Simulated example</span>
+    </div>
+  </header>
+  <main class="frame" id="main">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Scheduling example</h1>
+      <div class="task-flow" id="task-flow" role="group" aria-label="Scenario tasks and dependencies"></div>
+      <p class="hint" id="dependencies"></p>
+    </section>
+
+    <div class="view-bar">
+      <span id="scenario-scale"></span>
+      <a class="edit-link" href="#setup">Edit scenario</a>
+    </div>
+    <noscript>This interactive example needs JavaScript.</noscript>
+    <p id="page-error" class="notice error" role="alert" hidden></p>
+
+    <div class="workspace">
+      <section class="panel comparison" id="comparison" aria-labelledby="compare-title">
+        <header class="panel-heading">
+          <h2 id="compare-title">Policy comparison</h2>
+          <p>Both policies use the same tasks, review windows and review time. Each starts the oldest ready review that fits.</p>
+        </header>
+        <div class="legend" aria-label="Timeline legend">
+          <span><i class="key available"></i>Human review window</span>
+          <span><i class="key working"></i>Agent work</span>
+          <span><i class="key waiting"></i>Waiting for review</span>
+          <span><i class="key reviewing"></i>Active review</span>
+        </div>
+        <div id="schedules" aria-busy="true"><p>Loading schedules…</p></div>
+        <div class="outcomes">
+          <h3>What changed?</h3>
+          <p id="metric-summary" class="metric-summary"></p>
+          <table>
+            <thead><tr><th scope="col">Outcome</th><th scope="col">Batching</th><th scope="col">Planned</th><th scope="col" title="Planned minus Batching">Delta</th></tr></thead>
+            <tbody id="metric-rows"></tbody>
+          </table>
+          <details class="metric-notes">
+            <summary>How these measures work</summary>
+            <p>Delta is Planned minus Batching. Green indicates an improvement for that measure, and red indicates a worse result.</p>
+            <p>Switch Count counts transitions into and out of active review inside the full example. Back-to-back reviews count as one review period.</p>
+            <p>The longest gap is the longest interval without active review across this whole run, including time after tasks finish. Total review time adds up the modeled active intervals.</p>
+            <p>All tasks accepted by is the time of the final acceptance. The table shows “Not reached” if any task is still unaccepted at the end.</p>
+          </details>
+        </div>
+      </section>
+
+      <aside class="panel setup" id="setup" aria-labelledby="setup-title" tabindex="-1">
+        <h2 id="setup-title">Scenario inputs</h2>
+        <p class="hint">All times are in simulated seconds.</p>
+        <form id="inputs" novalidate>
+          <fieldset id="inputs-fields" disabled>
+            <legend>Human review windows</legend>
+            <div class="window-fields" id="window-fields"></div>
+          </fieldset>
+          <fieldset id="duration-fields" disabled>
+            <legend>Agent task durations</legend>
+            <div class="time-fields" id="task-durations"></div>
+          </fieldset>
+          <div class="time-fields review-field">
+            <label for="review-duration">Time per review</label>
+            <input id="review-duration" type="number" min="1" step="1" required disabled>
+          </div>
+          <button class="primary apply-button" id="apply" type="submit" disabled>Apply changes</button>
+          <p class="notice" id="input-status" role="status" hidden></p>
+          <p class="notice error" id="input-error" role="alert" hidden></p>
+        </form>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

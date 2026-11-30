@@ -1,0 +1,12 @@
+# Duration-aware planning protocol
+
+This follow-up asks whether choosing dispatch using a range of plausible durations improves on the main study's point-forecast planner. It inherits the eight conditions, stage duration models, calendar, 121 dispatch candidates, review rules, and guardrails from the [main study](chi-main-protocol.md). All reviews still take two assumed minutes.
+
+- Use ready-first Batching, the main study's point-forecast planner, and duration-aware planning. All three use Batching's review rules. Each planner chooses a fixed dispatch plan before evaluation.
+- Use seeds 2026112000–2026112255 for forecasting. Within each condition, give every candidate the same 256 stage duration vectors. Maximize mean goals accepted by minute 90, then minimize mean switches, then maximize mean full-horizon gap. Rank using integer totals over the common sample size and keep the first candidate on an exact tie. The first candidate is ready-first. Save the selected plans and their forecast scores before evaluation.
+- Use seeds 2026113000–2026113511 for evaluation. Each draw supplies one duration vector to all three policies. Use the same stage-keyed sampling rule across conditions and both phases. The forecast and evaluation seeds are disjoint from each other and from the main study's evaluation seeds.
+- Report mean outcomes and paired differences for duration-aware planning versus both alternatives, with 95% normal Monte Carlo intervals computed from paired standard errors. Include incomplete runs and counts of draws with fewer, equal, and more switches. Completion time among completed pairs uses only draws where both policies finish, alongside 90-minute-capped completion across all draws.
+- Report the guarded gain rate against each alternative, both over all draws and among qualifying pairs. Qualifying pairs accept all four goals with equal review time and no additional worker time for duration-aware planning. A gain means at least two fewer switches or newly fitting an optional 30-minute activity while work is pending. Retain both gap definitions and activity fits at 15, 30, and 60 minutes.
+- Save all evaluation events and metrics. Use the recorded plan changes and matched traces to explain a gain and a tradeoff or reversal if observed. Interpret the results within the sampled duration model and fixed candidate family.
+
+[Runnable manifest](chi-duration-aware.json)

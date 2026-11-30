@@ -1,0 +1,6452 @@
+{
+  "schema_version": 1,
+  "experiment": "chi-duration-aware",
+  "trace_shard_sha256": "8004cdf1382a699590d96be4bcbb919213e56781d6fed2c21dc9d476ee82e205",
+  "trace_time_unit": "second",
+  "first_evaluation_seed": 2026113000,
+  "last_evaluation_seed": 2026113511,
+  "policy_runs": 12288,
+  "settings": {
+    "dependent-roomy-predictable": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 6.0078125,
+            "sd": 0.9691612267140846
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 26.828873697916666,
+            "sd": 1.7208318967055811
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 28.30712890625,
+            "sd": 1.4067675954113346
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.99609375,
+            "sd": 0.062438815452783625
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9921875,
+            "sd": 0.12487763090556725
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 50.980078125,
+            "sd": 9.993982655460764
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 62.46513671875,
+            "sd": 2.293745891316359
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": 62.3571568627451,
+            "sd": 1.513673932765745
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.998046875,
+            "sd": 0.04419417382415922
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.123046875,
+            "sd": 0.3288122694816053
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.125,
+            "sd": 0.3310423554409472
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 5.515625,
+            "sd": 1.3416954837209456
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 21.059212239583335,
+            "sd": 5.1401333811912036
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 42.891666666666666,
+            "sd": 12.95072875551712
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.99609375,
+            "sd": 0.062438815452783625
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9921875,
+            "sd": 0.12487763090556725
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 36.39772135416667,
+            "sd": 11.309196180950897
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 47.51259765625,
+            "sd": 13.415038806862182
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": 47.34598039215686,
+            "sd": 13.173819965763055
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.919921875,
+            "sd": 0.271679551347451
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.572265625,
+            "sd": 0.4952339814961928
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 5.515625,
+            "sd": 1.3416954837209456
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 21.059212239583335,
+            "sd": 5.1401333811912036
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 42.891666666666666,
+            "sd": 12.95072875551712
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.99609375,
+            "sd": 0.062438815452783625
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9921875,
+            "sd": 0.12487763090556725
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 36.39772135416667,
+            "sd": 11.309196180950897
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 47.51259765625,
+            "sd": 13.415038806862182
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": 47.34598039215686,
+            "sd": 13.173819965763055
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.919921875,
+            "sd": 0.271679551347451
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.572265625,
+            "sd": 0.4952339814961928
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": -0.4921875,
+            "sd": 1.5040511178701144,
+            "mc95": [
+              -0.6224692812254027,
+              -0.3619057187745973
+            ],
+            "decreased": 197,
+            "tied": 237,
+            "increased": 78
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -5.769661458333333,
+            "sd": 4.9759038569601195,
+            "mc95": [
+              -6.2006771399074605,
+              -5.338645776759206
+            ],
+            "decreased": 381,
+            "tied": 127,
+            "increased": 4
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 14.584537760416666,
+            "sd": 13.05516871026054,
+            "mc95": [
+              13.453691465658107,
+              15.715384055175225
+            ],
+            "decreased": 37,
+            "tied": 184,
+            "increased": 291
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -14.582356770833334,
+            "sd": 12.316943814804253,
+            "mc95": [
+              -15.649257596463704,
+              -13.515455945202964
+            ],
+            "decreased": 383,
+            "tied": 0,
+            "increased": 129
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -14.9525390625,
+            "sd": 12.715871832250528,
+            "mc95": [
+              -16.05399526465721,
+              -13.851082860342789
+            ],
+            "decreased": 348,
+            "tied": 164,
+            "increased": 0
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": -15.011176470588236,
+            "sd": 12.706171263555154,
+            "mc95": [
+              -16.11394836269241,
+              -13.908404578484063
+            ],
+            "decreased": 348,
+            "tied": 162,
+            "increased": 0
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": -0.078125,
+            "sd": 0.26863065092144905,
+            "mc95": [
+              -0.10139394297538633,
+              -0.05485605702461367
+            ],
+            "decreased": 40,
+            "tied": 472,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.1171875,
+            "sd": 0.33389344656565395,
+            "mc95": [
+              -0.14610954423188946,
+              -0.08826545576811054
+            ],
+            "decreased": 62,
+            "tied": 448,
+            "increased": 2
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.447265625,
+            "sd": 0.6233803622799815,
+            "mc95": [
+              0.3932680560252291,
+              0.5012631939747709
+            ],
+            "decreased": 36,
+            "tied": 211,
+            "increased": 265
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 510,
+            "increased": 0
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 510,
+          "counts": {
+            "switch_reduction": 195,
+            "new_pending_activity_fit": 0,
+            "either": 195
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.380859375,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.380859375
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.38235294117647056,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.38235294117647056
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 510,
+          "counts": {
+            "switch_reduction": 0,
+            "new_pending_activity_fit": 0,
+            "either": 0
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {
+          "guarded_switch_reduction": 2026113002,
+          "switch_increase": 2026113014
+        },
+        "point_forecast": {}
+      }
+    },
+    "dependent-roomy-uncertain": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 5.80859375,
+            "sd": 1.2521935254762413
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 28.42919921875,
+            "sd": 7.5137862528903625
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 31.788639322916666,
+            "sd": 8.85733668113416
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.818359375,
+            "sd": 0.42914246142926193
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.1640625,
+            "sd": 0.37069446119633864
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.181640625,
+            "sd": 0.42914246142926193
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.63671875,
+            "sd": 0.8582849228585239
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.61416015625,
+            "sd": 24.390799983643365
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 48.457845052083336,
+            "sd": 15.285066790030172
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 65.31741536458334,
+            "sd": 13.014883262127574
+          },
+          "completion_if_complete_minutes": {
+            "n": 428,
+            "mean": 60.47316978193146,
+            "sd": 7.703185174063228
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.951171875,
+            "sd": 0.21571932584734108
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.2890625,
+            "sd": 0.45377035408516425
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.001953125,
+            "sd": 0.04419417382415922
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.353515625,
+            "sd": 0.4785285499747117
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.001953125,
+            "sd": 0.04419417382415922
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 5.6640625,
+            "sd": 1.2989674885090552
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 24.2853515625,
+            "sd": 9.708924619711897
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 40.57662760416667,
+            "sd": 13.363891171981711
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.876953125,
+            "sd": 0.3405074113897527
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.119140625,
+            "sd": 0.32427073645118054
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.123046875,
+            "sd": 0.3405074113897527
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.75390625,
+            "sd": 0.6810148227795054
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.65934244791667,
+            "sd": 24.507784951400563
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 38.24501953125,
+            "sd": 13.429258479169105
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 54.886328125,
+            "sd": 18.287181954770833
+          },
+          "completion_if_complete_minutes": {
+            "n": 451,
+            "mean": 50.1370288248337,
+            "sd": 13.784475205221446
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.87890625,
+            "sd": 0.3265552506124255
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.115234375,
+            "sd": 0.31961685683975627
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.515625,
+            "sd": 0.5002445585864012
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 5.6640625,
+            "sd": 1.2989674885090552
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 24.2853515625,
+            "sd": 9.708924619711897
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 40.57662760416667,
+            "sd": 13.363891171981711
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.876953125,
+            "sd": 0.3405074113897527
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.119140625,
+            "sd": 0.32427073645118054
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.123046875,
+            "sd": 0.3405074113897527
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.75390625,
+            "sd": 0.6810148227795054
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.65934244791667,
+            "sd": 24.507784951400563
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 38.24501953125,
+            "sd": 13.429258479169105
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 54.886328125,
+            "sd": 18.287181954770833
+          },
+          "completion_if_complete_minutes": {
+            "n": 451,
+            "mean": 50.1370288248337,
+            "sd": 13.784475205221446
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.87890625,
+            "sd": 0.3265552506124255
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.115234375,
+            "sd": 0.31961685683975627
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.515625,
+            "sd": 0.5002445585864012
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": -0.14453125,
+            "sd": 1.5635930618960272,
+            "mc95": [
+              -0.2799705889926575,
+              -0.009091911007342551
+            ],
+            "decreased": 141,
+            "tied": 266,
+            "increased": 105
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -4.14384765625,
+            "sd": 8.442144572039968,
+            "mc95": [
+              -4.875111121394217,
+              -3.4125841911057835
+            ],
+            "decreased": 321,
+            "tied": 131,
+            "increased": 60
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 8.78798828125,
+            "sd": 14.094780335781422,
+            "mc95": [
+              7.567090223791183,
+              10.008886338708816
+            ],
+            "decreased": 103,
+            "tied": 191,
+            "increased": 218
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.05859375,
+            "sd": 0.23509246837966843,
+            "mc95": [
+              0.03822990387184943,
+              0.07895759612815056
+            ],
+            "decreased": 0,
+            "tied": 482,
+            "increased": 30
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": -0.044921875,
+            "sd": 0.20733514128611452,
+            "mc95": [
+              -0.0628813653367561,
+              -0.026962384663243896
+            ],
+            "decreased": 23,
+            "tied": 489,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": -0.05859375,
+            "sd": 0.23509246837966843,
+            "mc95": [
+              -0.07895759612815056,
+              -0.03822990387184943
+            ],
+            "decreased": 30,
+            "tied": 482,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.1171875,
+            "sd": 0.47018493675933687,
+            "mc95": [
+              0.07645980774369886,
+              0.15791519225630113
+            ],
+            "decreased": 0,
+            "tied": 482,
+            "increased": 30
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.04518229166666665,
+            "sd": 1.0223585544655496,
+            "mc95": [
+              -0.04337499999999997,
+              0.13373958333333327
+            ],
+            "decreased": 0,
+            "tied": 511,
+            "increased": 1
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -10.212825520833333,
+            "sd": 16.606881467343257,
+            "mc95": [
+              -11.651323237073486,
+              -8.77432780459318
+            ],
+            "decreased": 338,
+            "tied": 0,
+            "increased": 174
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -10.431087239583333,
+            "sd": 12.769237768662439,
+            "mc95": [
+              -11.537166030141895,
+              -9.32500844902477
+            ],
+            "decreased": 271,
+            "tied": 231,
+            "increased": 10
+          },
+          "completion_if_complete_minutes": {
+            "n": 428,
+            "mean": -11.074143302180685,
+            "sd": 12.87597364422312,
+            "mc95": [
+              -12.29401531045904,
+              -9.85427129390233
+            ],
+            "decreased": 248,
+            "tied": 170,
+            "increased": 10
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": -0.072265625,
+            "sd": 0.33784794885567715,
+            "mc95": [
+              -0.10153021051661236,
+              -0.04300103948338764
+            ],
+            "decreased": 49,
+            "tied": 451,
+            "increased": 12
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.173828125,
+            "sd": 0.4956351494001806,
+            "mc95": [
+              -0.21676032945407123,
+              -0.13089592054592877
+            ],
+            "decreased": 115,
+            "tied": 371,
+            "increased": 26
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": -0.001953125,
+            "sd": 0.04419417382415922,
+            "mc95": [
+              -0.00578125,
+              0.0018749999999999995
+            ],
+            "decreased": 1,
+            "tied": 511,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.162109375,
+            "sd": 0.6818085221028944,
+            "mc95": [
+              0.10305072489240749,
+              0.2211680251075925
+            ],
+            "decreased": 84,
+            "tied": 261,
+            "increased": 167
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": -0.001953125,
+            "sd": 0.04419417382415922,
+            "mc95": [
+              -0.00578125,
+              0.0018749999999999995
+            ],
+            "decreased": 1,
+            "tied": 511,
+            "increased": 0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_if_complete_minutes": {
+            "n": 451,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 451,
+            "increased": 0
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 428,
+          "counts": {
+            "switch_reduction": 131,
+            "new_pending_activity_fit": 9,
+            "either": 133
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.255859375,
+            "new_pending_activity_fit": 0.017578125,
+            "either": 0.259765625
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.3060747663551402,
+            "new_pending_activity_fit": 0.02102803738317757,
+            "either": 0.3107476635514019
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 451,
+          "counts": {
+            "switch_reduction": 0,
+            "new_pending_activity_fit": 0,
+            "either": 0
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {
+          "switch_increase": 2026113005,
+          "guarded_switch_reduction": 2026113011
+        },
+        "point_forecast": {}
+      }
+    },
+    "dependent-tight-predictable": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 4.60546875,
+            "sd": 0.9197811867541373
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 28.9609375,
+            "sd": 1.6547498791136426
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 29.39453125,
+            "sd": 0.9197811867541373
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.724609375,
+            "sd": 0.44714778172169223
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.275390625,
+            "sd": 0.44714778172169223
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.275390625,
+            "sd": 0.44714778172169223
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.44921875,
+            "sd": 0.8942955634433845
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 87.05833333333334,
+            "sd": 26.67809751742767
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 70.7265625,
+            "sd": 11.918979483068515
+          },
+          "completion_if_complete_minutes": {
+            "n": 371,
+            "mean": 63.40161725067385,
+            "sd": 0.9170443557453002
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.697265625,
+            "sd": 0.45989059337706867
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.697265625,
+            "sd": 0.45989059337706867
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 4.60546875,
+            "sd": 0.9197811867541373
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 28.9609375,
+            "sd": 1.6547498791136426
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 29.39453125,
+            "sd": 0.9197811867541373
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.724609375,
+            "sd": 0.44714778172169223
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.275390625,
+            "sd": 0.44714778172169223
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.275390625,
+            "sd": 0.44714778172169223
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.44921875,
+            "sd": 0.8942955634433845
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 87.05833333333334,
+            "sd": 26.67809751742767
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 70.7265625,
+            "sd": 11.918979483068515
+          },
+          "completion_if_complete_minutes": {
+            "n": 371,
+            "mean": 63.40161725067385,
+            "sd": 0.9170443557453002
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.697265625,
+            "sd": 0.45989059337706867
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.697265625,
+            "sd": 0.45989059337706867
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 5.85546875,
+            "sd": 0.5183608960859201
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 26.78125,
+            "sd": 2.814381573262894
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 28.484375,
+            "sd": 3.1603818912641137
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.98828125,
+            "sd": 0.10772225920023014
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9765625,
+            "sd": 0.21544451840046028
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 59.36328125,
+            "sd": 14.91822386845444
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 62.66015625,
+            "sd": 3.79020965281985
+          },
+          "completion_if_complete_minutes": {
+            "n": 506,
+            "mean": 62.33596837944664,
+            "sd": 2.3559006919404073
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.06640625,
+            "sd": 0.24923439521329827
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.072265625,
+            "sd": 0.25918044804296003
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": 1.25,
+            "sd": 1.0616974924891411,
+            "mc95": [
+              1.1580351466777914,
+              1.3419648533222086
+            ],
+            "decreased": 12,
+            "tied": 168,
+            "increased": 332
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -2.1796875,
+            "sd": 3.1378843976715722,
+            "mc95": [
+              -2.4514928686811968,
+              -1.9078821313188032
+            ],
+            "decreased": 354,
+            "tied": 148,
+            "increased": 10
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": -0.91015625,
+            "sd": 3.4139884874392745,
+            "mc95": [
+              -1.2058779152692365,
+              -0.6144345847307634
+            ],
+            "decreased": 332,
+            "tied": 167,
+            "increased": 13
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.263671875,
+            "sd": 0.4410543693271205,
+            "mc95": [
+              0.22546748941066255,
+              0.3018762605893375
+            ],
+            "decreased": 0,
+            "tied": 377,
+            "increased": 135
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": -0.263671875,
+            "sd": 0.4410543693271205,
+            "mc95": [
+              -0.3018762605893375,
+              -0.22546748941066255
+            ],
+            "decreased": 135,
+            "tied": 377,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": -0.263671875,
+            "sd": 0.4410543693271205,
+            "mc95": [
+              -0.3018762605893375,
+              -0.22546748941066255
+            ],
+            "decreased": 135,
+            "tied": 377,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.52734375,
+            "sd": 0.882108738654241,
+            "mc95": [
+              0.4509349788213251,
+              0.603752521178675
+            ],
+            "decreased": 0,
+            "tied": 377,
+            "increased": 135
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -27.695052083333334,
+            "sd": 28.0453842430476,
+            "mc95": [
+              -30.124359552290393,
+              -25.265744614376274
+            ],
+            "decreased": 372,
+            "tied": 0,
+            "increased": 140
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -8.06640625,
+            "sd": 12.032062693343805,
+            "mc95": [
+              -9.108630507460322,
+              -7.024181992539678
+            ],
+            "decreased": 288,
+            "tied": 221,
+            "increased": 3
+          },
+          "completion_if_complete_minutes": {
+            "n": 371,
+            "mean": -1.0188679245283019,
+            "sd": 2.640059338260402,
+            "mc95": [
+              -1.287515425360285,
+              -0.7502204236963188
+            ],
+            "decreased": 153,
+            "tied": 215,
+            "increased": 3
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.630859375,
+            "sd": 0.5182244673702828,
+            "mc95": [
+              -0.6757482792941534,
+              -0.5859704707058466
+            ],
+            "decreased": 332,
+            "tied": 171,
+            "increased": 9
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": -0.625,
+            "sd": 0.5308487462445706,
+            "mc95": [
+              -0.6709824266611043,
+              -0.5790175733388957
+            ],
+            "decreased": 332,
+            "tied": 168,
+            "increased": 12
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 1.25,
+            "sd": 1.0616974924891411,
+            "mc95": [
+              1.1580351466777914,
+              1.3419648533222086
+            ],
+            "decreased": 12,
+            "tied": 168,
+            "increased": 332
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -2.1796875,
+            "sd": 3.1378843976715722,
+            "mc95": [
+              -2.4514928686811968,
+              -1.9078821313188032
+            ],
+            "decreased": 354,
+            "tied": 148,
+            "increased": 10
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": -0.91015625,
+            "sd": 3.4139884874392745,
+            "mc95": [
+              -1.2058779152692365,
+              -0.6144345847307634
+            ],
+            "decreased": 332,
+            "tied": 167,
+            "increased": 13
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.263671875,
+            "sd": 0.4410543693271205,
+            "mc95": [
+              0.22546748941066255,
+              0.3018762605893375
+            ],
+            "decreased": 0,
+            "tied": 377,
+            "increased": 135
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": -0.263671875,
+            "sd": 0.4410543693271205,
+            "mc95": [
+              -0.3018762605893375,
+              -0.22546748941066255
+            ],
+            "decreased": 135,
+            "tied": 377,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": -0.263671875,
+            "sd": 0.4410543693271205,
+            "mc95": [
+              -0.3018762605893375,
+              -0.22546748941066255
+            ],
+            "decreased": 135,
+            "tied": 377,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.52734375,
+            "sd": 0.882108738654241,
+            "mc95": [
+              0.4509349788213251,
+              0.603752521178675
+            ],
+            "decreased": 0,
+            "tied": 377,
+            "increased": 135
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -27.695052083333334,
+            "sd": 28.0453842430476,
+            "mc95": [
+              -30.124359552290393,
+              -25.265744614376274
+            ],
+            "decreased": 372,
+            "tied": 0,
+            "increased": 140
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -8.06640625,
+            "sd": 12.032062693343805,
+            "mc95": [
+              -9.108630507460322,
+              -7.024181992539678
+            ],
+            "decreased": 288,
+            "tied": 221,
+            "increased": 3
+          },
+          "completion_if_complete_minutes": {
+            "n": 371,
+            "mean": -1.0188679245283019,
+            "sd": 2.640059338260402,
+            "mc95": [
+              -1.287515425360285,
+              -0.7502204236963188
+            ],
+            "decreased": 153,
+            "tied": 215,
+            "increased": 3
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.630859375,
+            "sd": 0.5182244673702828,
+            "mc95": [
+              -0.6757482792941534,
+              -0.5859704707058466
+            ],
+            "decreased": 332,
+            "tied": 171,
+            "increased": 9
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": -0.625,
+            "sd": 0.5308487462445706,
+            "mc95": [
+              -0.6709824266611043,
+              -0.5790175733388957
+            ],
+            "decreased": 332,
+            "tied": 168,
+            "increased": 12
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 371,
+          "counts": {
+            "switch_reduction": 9,
+            "new_pending_activity_fit": 6,
+            "either": 9
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.017578125,
+            "new_pending_activity_fit": 0.01171875,
+            "either": 0.017578125
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.02425876010781671,
+            "new_pending_activity_fit": 0.016172506738544475,
+            "either": 0.02425876010781671
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 371,
+          "counts": {
+            "switch_reduction": 9,
+            "new_pending_activity_fit": 6,
+            "either": 9
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.017578125,
+            "new_pending_activity_fit": 0.01171875,
+            "either": 0.017578125
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.02425876010781671,
+            "new_pending_activity_fit": 0.016172506738544475,
+            "either": 0.02425876010781671
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {
+          "switch_increase": 2026113002,
+          "guarded_switch_reduction": 2026113022
+        },
+        "point_forecast": {
+          "switch_increase": 2026113002,
+          "guarded_switch_reduction": 2026113022
+        }
+      }
+    },
+    "dependent-tight-uncertain": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 4.7890625,
+            "sd": 1.040490203228122
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.8921875,
+            "sd": 6.253563519874733
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 30.5826171875,
+            "sd": 6.233371227471818
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.541015625,
+            "sd": 0.5719104384932436
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.419921875,
+            "sd": 0.4940285232164917
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.458984375,
+            "sd": 0.5719104384932436
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.08203125,
+            "sd": 1.1438208769864873
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.42552083333334,
+            "sd": 24.310584867173393
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 78.38873697916667,
+            "sd": 26.711532932753467
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 74.20182291666667,
+            "sd": 13.656706708217174
+          },
+          "completion_if_complete_minutes": {
+            "n": 297,
+            "mean": 62.76543209876543,
+            "sd": 3.0751993347050517
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.583984375,
+            "sd": 0.4933782103658374
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.58984375,
+            "sd": 0.49234291006968955
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 4.7890625,
+            "sd": 1.040490203228122
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.8921875,
+            "sd": 6.253563519874733
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 30.5826171875,
+            "sd": 6.233371227471818
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.541015625,
+            "sd": 0.5719104384932436
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.419921875,
+            "sd": 0.4940285232164917
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.458984375,
+            "sd": 0.5719104384932436
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.08203125,
+            "sd": 1.1438208769864873
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.42552083333334,
+            "sd": 24.310584867173393
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 78.38873697916667,
+            "sd": 26.711532932753467
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 74.20182291666667,
+            "sd": 13.656706708217174
+          },
+          "completion_if_complete_minutes": {
+            "n": 297,
+            "mean": 62.76543209876543,
+            "sd": 3.0751993347050517
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.583984375,
+            "sd": 0.4933782103658374
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.58984375,
+            "sd": 0.49234291006968955
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 5.39453125,
+            "sd": 0.9282526643141199
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 28.224641927083333,
+            "sd": 7.355324235512626
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 31.77568359375,
+            "sd": 8.902177024927335
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.826171875,
+            "sd": 0.3945055536355795
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.16796875,
+            "sd": 0.37420414570318183
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.173828125,
+            "sd": 0.3945055536355795
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.65234375,
+            "sd": 0.789011107271159
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.65934244791667,
+            "sd": 24.507784951400563
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 61.82604166666667,
+            "sd": 21.967644821512646
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 65.41604817708334,
+            "sd": 13.11158547945364
+          },
+          "completion_if_complete_minutes": {
+            "n": 426,
+            "mean": 60.45309076682316,
+            "sd": 7.727601423340654
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.236328125,
+            "sd": 0.4252414920554646
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.30078125,
+            "sd": 0.45904624919947834
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": 0.60546875,
+            "sd": 1.4377525728932141,
+            "mc95": [
+              0.4809297872397533,
+              0.7300077127602467
+            ],
+            "decreased": 76,
+            "tied": 207,
+            "increased": 229
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -1.6675455729166666,
+            "sd": 7.8970890062649115,
+            "mc95": [
+              -2.351596008442214,
+              -0.9834951373911193
+            ],
+            "decreased": 292,
+            "tied": 154,
+            "increased": 66
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 1.19306640625,
+            "sd": 9.874933794925388,
+            "mc95": [
+              0.3376939066054063,
+              2.048438905894594
+            ],
+            "decreased": 230,
+            "tied": 188,
+            "increased": 94
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.28515625,
+            "sd": 0.45193038338727726,
+            "mc95": [
+              0.24600977775712096,
+              0.32430272224287904
+            ],
+            "decreased": 0,
+            "tied": 366,
+            "increased": 146
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": -0.251953125,
+            "sd": 0.43455906274261696,
+            "mc95": [
+              -0.28959488336119343,
+              -0.2143113666388066
+            ],
+            "decreased": 129,
+            "tied": 383,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": -0.28515625,
+            "sd": 0.45193038338727726,
+            "mc95": [
+              -0.32430272224287904,
+              -0.24600977775712096
+            ],
+            "decreased": 146,
+            "tied": 366,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.5703125,
+            "sd": 0.9038607667745545,
+            "mc95": [
+              0.4920195555142419,
+              0.6486054444857581
+            ],
+            "decreased": 0,
+            "tied": 366,
+            "increased": 146
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.23382161458333334,
+            "sd": 1.846821426288244,
+            "mc95": [
+              0.07384887019762729,
+              0.39379435896903936
+            ],
+            "decreased": 0,
+            "tied": 499,
+            "increased": 13
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -16.5626953125,
+            "sd": 30.2064666915885,
+            "mc95": [
+              -19.179196998080208,
+              -13.946193626919795
+            ],
+            "decreased": 336,
+            "tied": 0,
+            "increased": 176
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -8.785774739583333,
+            "sd": 12.65426543887026,
+            "mc95": [
+              -9.8818945601714,
+              -7.689654918995267
+            ],
+            "decreased": 239,
+            "tied": 253,
+            "increased": 20
+          },
+          "completion_if_complete_minutes": {
+            "n": 297,
+            "mean": -3.2144781144781147,
+            "sd": 8.390310054710602,
+            "mc95": [
+              -4.168714245760937,
+              -2.2602419831952925
+            ],
+            "decreased": 110,
+            "tied": 167,
+            "increased": 20
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.34765625,
+            "sd": 0.6381804913426394,
+            "mc95": [
+              -0.40293581474854456,
+              -0.29237668525145544
+            ],
+            "decreased": 224,
+            "tied": 242,
+            "increased": 46
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": -0.2890625,
+            "sd": 0.7094811505145296,
+            "mc95": [
+              -0.35051816924997503,
+              -0.22760683075002497
+            ],
+            "decreased": 224,
+            "tied": 212,
+            "increased": 76
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 0.60546875,
+            "sd": 1.4377525728932141,
+            "mc95": [
+              0.4809297872397533,
+              0.7300077127602467
+            ],
+            "decreased": 76,
+            "tied": 207,
+            "increased": 229
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -1.6675455729166666,
+            "sd": 7.8970890062649115,
+            "mc95": [
+              -2.351596008442214,
+              -0.9834951373911193
+            ],
+            "decreased": 292,
+            "tied": 154,
+            "increased": 66
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 1.19306640625,
+            "sd": 9.874933794925388,
+            "mc95": [
+              0.3376939066054063,
+              2.048438905894594
+            ],
+            "decreased": 230,
+            "tied": 188,
+            "increased": 94
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.28515625,
+            "sd": 0.45193038338727726,
+            "mc95": [
+              0.24600977775712096,
+              0.32430272224287904
+            ],
+            "decreased": 0,
+            "tied": 366,
+            "increased": 146
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": -0.251953125,
+            "sd": 0.43455906274261696,
+            "mc95": [
+              -0.28959488336119343,
+              -0.2143113666388066
+            ],
+            "decreased": 129,
+            "tied": 383,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": -0.28515625,
+            "sd": 0.45193038338727726,
+            "mc95": [
+              -0.32430272224287904,
+              -0.24600977775712096
+            ],
+            "decreased": 146,
+            "tied": 366,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.5703125,
+            "sd": 0.9038607667745545,
+            "mc95": [
+              0.4920195555142419,
+              0.6486054444857581
+            ],
+            "decreased": 0,
+            "tied": 366,
+            "increased": 146
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.23382161458333334,
+            "sd": 1.846821426288244,
+            "mc95": [
+              0.07384887019762729,
+              0.39379435896903936
+            ],
+            "decreased": 0,
+            "tied": 499,
+            "increased": 13
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -16.5626953125,
+            "sd": 30.2064666915885,
+            "mc95": [
+              -19.179196998080208,
+              -13.946193626919795
+            ],
+            "decreased": 336,
+            "tied": 0,
+            "increased": 176
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -8.785774739583333,
+            "sd": 12.65426543887026,
+            "mc95": [
+              -9.8818945601714,
+              -7.689654918995267
+            ],
+            "decreased": 239,
+            "tied": 253,
+            "increased": 20
+          },
+          "completion_if_complete_minutes": {
+            "n": 297,
+            "mean": -3.2144781144781147,
+            "sd": 8.390310054710602,
+            "mc95": [
+              -4.168714245760937,
+              -2.2602419831952925
+            ],
+            "decreased": 110,
+            "tied": 167,
+            "increased": 20
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.34765625,
+            "sd": 0.6381804913426394,
+            "mc95": [
+              -0.40293581474854456,
+              -0.29237668525145544
+            ],
+            "decreased": 224,
+            "tied": 242,
+            "increased": 46
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": -0.2890625,
+            "sd": 0.7094811505145296,
+            "mc95": [
+              -0.35051816924997503,
+              -0.22760683075002497
+            ],
+            "decreased": 224,
+            "tied": 212,
+            "increased": 76
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 297,
+          "counts": {
+            "switch_reduction": 60,
+            "new_pending_activity_fit": 30,
+            "either": 60
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.1171875,
+            "new_pending_activity_fit": 0.05859375,
+            "either": 0.1171875
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.20202020202020202,
+            "new_pending_activity_fit": 0.10101010101010101,
+            "either": 0.20202020202020202
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 297,
+          "counts": {
+            "switch_reduction": 60,
+            "new_pending_activity_fit": 30,
+            "either": 60
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.1171875,
+            "new_pending_activity_fit": 0.05859375,
+            "either": 0.1171875
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.20202020202020202,
+            "new_pending_activity_fit": 0.10101010101010101,
+            "either": 0.20202020202020202
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {
+          "switch_increase": 2026113003,
+          "guarded_switch_reduction": 2026113012
+        },
+        "point_forecast": {
+          "switch_increase": 2026113003,
+          "guarded_switch_reduction": 2026113012
+        }
+      }
+    },
+    "independent-roomy-predictable": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 5.17578125,
+            "sd": 1.5171425450355505
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 21.187662760416668,
+            "sd": 6.3563859496858175
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 42.85598958333333,
+            "sd": 12.693761230908802
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.99609375,
+            "sd": 0.062438815452783625
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9921875,
+            "sd": 0.12487763090556725
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 34.51442057291667,
+            "sd": 11.981967808603569
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 47.692805989583334,
+            "sd": 13.312974378609503
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": 47.5268954248366,
+            "sd": 13.0717677306633
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.806640625,
+            "sd": 0.3953185489412131
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.126953125,
+            "sd": 0.33324604919681156
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.640625,
+            "sd": 0.480286525702145
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 5.17578125,
+            "sd": 1.5171425450355505
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 21.187662760416668,
+            "sd": 6.3563859496858175
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 42.85598958333333,
+            "sd": 12.693761230908802
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.99609375,
+            "sd": 0.062438815452783625
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9921875,
+            "sd": 0.12487763090556725
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 34.51442057291667,
+            "sd": 11.981967808603569
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 47.692805989583334,
+            "sd": 13.312974378609503
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": 47.5268954248366,
+            "sd": 13.0717677306633
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.806640625,
+            "sd": 0.3953185489412131
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.126953125,
+            "sd": 0.33324604919681156
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.640625,
+            "sd": 0.480286525702145
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 5.03515625,
+            "sd": 1.5623801323884632
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 20.222102864583334,
+            "sd": 6.441254706381809
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 45.25296223958333,
+            "sd": 12.129933396620224
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.99609375,
+            "sd": 0.062438815452783625
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9921875,
+            "sd": 0.12487763090556725
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 30.738020833333334,
+            "sd": 11.810367760506006
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 45.325846354166664,
+            "sd": 12.885123483965799
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": 45.15065359477124,
+            "sd": 12.60182736096056
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.767578125,
+            "sd": 0.4227896287818322
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.130859375,
+            "sd": 0.33757632136971744
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.73046875,
+            "sd": 0.44415025291271265
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": -0.140625,
+            "sd": 0.7479587355320535,
+            "mc95": [
+              -0.20541362000794772,
+              -0.07583637999205227
+            ],
+            "decreased": 55,
+            "tied": 438,
+            "increased": 19
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -0.9655598958333333,
+            "sd": 3.343971425024837,
+            "mc95": [
+              -1.2552166424976487,
+              -0.6759031491690181
+            ],
+            "decreased": 73,
+            "tied": 433,
+            "increased": 6
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 2.39697265625,
+            "sd": 7.536201969979524,
+            "mc95": [
+              1.7441824653729174,
+              3.0497628471270826
+            ],
+            "decreased": 16,
+            "tied": 418,
+            "increased": 78
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -3.7763997395833333,
+            "sd": 8.584043992033136,
+            "mc95": [
+              -4.519954614887691,
+              -3.032844864278975
+            ],
+            "decreased": 302,
+            "tied": 127,
+            "increased": 83
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -2.366959635416667,
+            "sd": 7.517565602395593,
+            "mc95": [
+              -3.018135533311577,
+              -1.7157837375217564
+            ],
+            "decreased": 76,
+            "tied": 428,
+            "increased": 8
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": -2.37624183006536,
+            "sd": 7.530853247657786,
+            "mc95": [
+              -3.029846532285843,
+              -1.7226371278448767
+            ],
+            "decreased": 76,
+            "tied": 426,
+            "increased": 8
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": -0.0390625,
+            "sd": 0.21316159815406,
+            "mc95": [
+              -0.05752668141405397,
+              -0.020598318585946036
+            ],
+            "decreased": 22,
+            "tied": 488,
+            "increased": 2
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625,
+            "mc95": [
+              -0.001502236452450039,
+              0.00931473645245004
+            ],
+            "decreased": 0,
+            "tied": 510,
+            "increased": 2
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.08984375,
+            "sd": 0.2929944847633847,
+            "mc95": [
+              0.06446439758926013,
+              0.11522310241073987
+            ],
+            "decreased": 1,
+            "tied": 464,
+            "increased": 47
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": -0.140625,
+            "sd": 0.7479587355320535,
+            "mc95": [
+              -0.20541362000794772,
+              -0.07583637999205227
+            ],
+            "decreased": 55,
+            "tied": 438,
+            "increased": 19
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -0.9655598958333333,
+            "sd": 3.343971425024837,
+            "mc95": [
+              -1.2552166424976487,
+              -0.6759031491690181
+            ],
+            "decreased": 73,
+            "tied": 433,
+            "increased": 6
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 2.39697265625,
+            "sd": 7.536201969979524,
+            "mc95": [
+              1.7441824653729174,
+              3.0497628471270826
+            ],
+            "decreased": 16,
+            "tied": 418,
+            "increased": 78
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -3.7763997395833333,
+            "sd": 8.584043992033136,
+            "mc95": [
+              -4.519954614887691,
+              -3.032844864278975
+            ],
+            "decreased": 302,
+            "tied": 127,
+            "increased": 83
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -2.366959635416667,
+            "sd": 7.517565602395593,
+            "mc95": [
+              -3.018135533311577,
+              -1.7157837375217564
+            ],
+            "decreased": 76,
+            "tied": 428,
+            "increased": 8
+          },
+          "completion_if_complete_minutes": {
+            "n": 510,
+            "mean": -2.37624183006536,
+            "sd": 7.530853247657786,
+            "mc95": [
+              -3.029846532285843,
+              -1.7226371278448767
+            ],
+            "decreased": 76,
+            "tied": 426,
+            "increased": 8
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": -0.0390625,
+            "sd": 0.21316159815406,
+            "mc95": [
+              -0.05752668141405397,
+              -0.020598318585946036
+            ],
+            "decreased": 22,
+            "tied": 488,
+            "increased": 2
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625,
+            "mc95": [
+              -0.001502236452450039,
+              0.00931473645245004
+            ],
+            "decreased": 0,
+            "tied": 510,
+            "increased": 2
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.08984375,
+            "sd": 0.2929944847633847,
+            "mc95": [
+              0.06446439758926013,
+              0.11522310241073987
+            ],
+            "decreased": 1,
+            "tied": 464,
+            "increased": 47
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 510,
+          "counts": {
+            "switch_reduction": 55,
+            "new_pending_activity_fit": 2,
+            "either": 55
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.107421875,
+            "new_pending_activity_fit": 0.00390625,
+            "either": 0.107421875
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.10784313725490197,
+            "new_pending_activity_fit": 0.00392156862745098,
+            "either": 0.10784313725490197
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 510,
+          "counts": {
+            "switch_reduction": 55,
+            "new_pending_activity_fit": 2,
+            "either": 55
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.107421875,
+            "new_pending_activity_fit": 0.00390625,
+            "either": 0.107421875
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.10784313725490197,
+            "new_pending_activity_fit": 0.00392156862745098,
+            "either": 0.10784313725490197
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {
+          "guarded_switch_reduction": 2026113000,
+          "switch_increase": 2026113023
+        },
+        "point_forecast": {
+          "guarded_switch_reduction": 2026113000,
+          "switch_increase": 2026113023
+        }
+      }
+    },
+    "independent-roomy-uncertain": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 5.1953125,
+            "sd": 1.5655718336571174
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 25.027180989583332,
+            "sd": 9.664850225013348
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 40.87008463541667,
+            "sd": 13.067671715635562
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.87890625,
+            "sd": 0.33832842084615133
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.1171875,
+            "sd": 0.32195814170445314
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.12109375,
+            "sd": 0.33832842084615133
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.7578125,
+            "sd": 0.6766568416923027
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.65934244791667,
+            "sd": 24.507784951400563
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 35.902897135416666,
+            "sd": 12.647415924012142
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 54.60250651041667,
+            "sd": 18.208093537359495
+          },
+          "completion_if_complete_minutes": {
+            "n": 452,
+            "mean": 49.90372418879056,
+            "sd": 13.668206167490986
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.84765625,
+            "sd": 0.3597052160669253
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.291015625,
+            "sd": 0.4546749379153171
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.001953125,
+            "sd": 0.04419417382415922
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.642578125,
+            "sd": 0.4797092173589935
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 5.1953125,
+            "sd": 1.5655718336571174
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 25.027180989583332,
+            "sd": 9.664850225013348
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 40.87008463541667,
+            "sd": 13.067671715635562
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.87890625,
+            "sd": 0.33832842084615133
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.1171875,
+            "sd": 0.32195814170445314
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.12109375,
+            "sd": 0.33832842084615133
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.7578125,
+            "sd": 0.6766568416923027
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.65934244791667,
+            "sd": 24.507784951400563
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 35.902897135416666,
+            "sd": 12.647415924012142
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 54.60250651041667,
+            "sd": 18.208093537359495
+          },
+          "completion_if_complete_minutes": {
+            "n": 452,
+            "mean": 49.90372418879056,
+            "sd": 13.668206167490986
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.84765625,
+            "sd": 0.3597052160669253
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.291015625,
+            "sd": 0.4546749379153171
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.001953125,
+            "sd": 0.04419417382415922
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.642578125,
+            "sd": 0.4797092173589935
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.00390625,
+            "sd": 0.062438815452783625
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 5.01953125,
+            "sd": 1.4961167526544796
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 24.768229166666668,
+            "sd": 10.673070624815342
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 43.17454427083333,
+            "sd": 12.924133999098398
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.876953125,
+            "sd": 0.36812330656400505
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.11328125,
+            "sd": 0.3172462466564617
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.123046875,
+            "sd": 0.36812330656400505
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.75390625,
+            "sd": 0.7362466131280101
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.70078125,
+            "sd": 24.65189203854597
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 36.45341796875,
+            "sd": 14.289927630104465
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 52.91806640625,
+            "sd": 18.685947627017796
+          },
+          "completion_if_complete_minutes": {
+            "n": 454,
+            "mean": 48.180726872246694,
+            "sd": 13.975715208363424
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.845703125,
+            "sd": 0.3615863798972544
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.306640625,
+            "sd": 0.46154980538112905
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.017578125,
+            "sd": 0.1315405994561518
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.744140625,
+            "sd": 0.4367699038106396
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.01953125,
+            "sd": 0.13851806879105952
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": -0.17578125,
+            "sd": 1.8748409913007151,
+            "mc95": [
+              -0.3381810653779175,
+              -0.01338143462208255
+            ],
+            "decreased": 140,
+            "tied": 243,
+            "increased": 129
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -0.2589518229166667,
+            "sd": 6.884154060854066,
+            "mc95": [
+              -0.855261245264112,
+              0.33735759943077864
+            ],
+            "decreased": 178,
+            "tied": 138,
+            "increased": 196
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 2.304459635416667,
+            "sd": 8.12354980925687,
+            "mc95": [
+              1.6007930336312204,
+              3.0081262372021134
+            ],
+            "decreased": 92,
+            "tied": 233,
+            "increased": 187
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": -0.001953125,
+            "sd": 0.11702481777195677,
+            "mc95": [
+              -0.012089882671174652,
+              0.008183632671174652
+            ],
+            "decreased": 2,
+            "tied": 508,
+            "increased": 2
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": -0.00390625,
+            "sd": 0.062438815452783625,
+            "mc95": [
+              -0.00931473645245004,
+              0.001502236452450039
+            ],
+            "decreased": 2,
+            "tied": 510,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.001953125,
+            "sd": 0.11702481777195677,
+            "mc95": [
+              -0.008183632671174652,
+              0.012089882671174652
+            ],
+            "decreased": 2,
+            "tied": 508,
+            "increased": 2
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": -0.00390625,
+            "sd": 0.23404963554391353,
+            "mc95": [
+              -0.024179765342349304,
+              0.016367265342349304
+            ],
+            "decreased": 2,
+            "tied": 508,
+            "increased": 2
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.04143880208333334,
+            "sd": 0.9376530546359115,
+            "mc95": [
+              -0.03978124999999999,
+              0.12265885416666666
+            ],
+            "decreased": 0,
+            "tied": 511,
+            "increased": 1
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 0.5505208333333335,
+            "sd": 14.55852730448704,
+            "mc95": [
+              -0.7105472558504725,
+              1.8115889225171395
+            ],
+            "decreased": 260,
+            "tied": 13,
+            "increased": 239
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -1.6844401041666668,
+            "sd": 7.399708352642557,
+            "mc95": [
+              -2.325407138648812,
+              -1.0434730696845214
+            ],
+            "decreased": 114,
+            "tied": 308,
+            "increased": 90
+          },
+          "completion_if_complete_minutes": {
+            "n": 452,
+            "mean": -1.8018436578171093,
+            "sd": 7.710589678716986,
+            "mc95": [
+              -2.5126878944117093,
+              -1.0909994212225094
+            ],
+            "decreased": 112,
+            "tied": 250,
+            "increased": 90
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": -0.001953125,
+            "sd": 0.40784394888711495,
+            "mc95": [
+              -0.03728080468568738,
+              0.03337455468568738
+            ],
+            "decreased": 43,
+            "tied": 427,
+            "increased": 42
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.015625,
+            "sd": 0.5593450881101532,
+            "mc95": [
+              -0.032825796341194334,
+              0.06407579634119434
+            ],
+            "decreased": 76,
+            "tied": 352,
+            "increased": 84
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.015625,
+            "sd": 0.13901385984484718,
+            "mc95": [
+              0.003583538735537052,
+              0.027666461264462948
+            ],
+            "decreased": 1,
+            "tied": 502,
+            "increased": 9
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.1015625,
+            "sd": 0.5134564008152596,
+            "mc95": [
+              0.05708660839963677,
+              0.14603839160036322
+            ],
+            "decreased": 44,
+            "tied": 372,
+            "increased": 96
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.015625,
+            "sd": 0.13901385984484718,
+            "mc95": [
+              0.003583538735537052,
+              0.027666461264462948
+            ],
+            "decreased": 1,
+            "tied": 502,
+            "increased": 9
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": -0.17578125,
+            "sd": 1.8748409913007151,
+            "mc95": [
+              -0.3381810653779175,
+              -0.01338143462208255
+            ],
+            "decreased": 140,
+            "tied": 243,
+            "increased": 129
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": -0.2589518229166667,
+            "sd": 6.884154060854066,
+            "mc95": [
+              -0.855261245264112,
+              0.33735759943077864
+            ],
+            "decreased": 178,
+            "tied": 138,
+            "increased": 196
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 2.304459635416667,
+            "sd": 8.12354980925687,
+            "mc95": [
+              1.6007930336312204,
+              3.0081262372021134
+            ],
+            "decreased": 92,
+            "tied": 233,
+            "increased": 187
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": -0.001953125,
+            "sd": 0.11702481777195677,
+            "mc95": [
+              -0.012089882671174652,
+              0.008183632671174652
+            ],
+            "decreased": 2,
+            "tied": 508,
+            "increased": 2
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": -0.00390625,
+            "sd": 0.062438815452783625,
+            "mc95": [
+              -0.00931473645245004,
+              0.001502236452450039
+            ],
+            "decreased": 2,
+            "tied": 510,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.001953125,
+            "sd": 0.11702481777195677,
+            "mc95": [
+              -0.008183632671174652,
+              0.012089882671174652
+            ],
+            "decreased": 2,
+            "tied": 508,
+            "increased": 2
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": -0.00390625,
+            "sd": 0.23404963554391353,
+            "mc95": [
+              -0.024179765342349304,
+              0.016367265342349304
+            ],
+            "decreased": 2,
+            "tied": 508,
+            "increased": 2
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.04143880208333334,
+            "sd": 0.9376530546359115,
+            "mc95": [
+              -0.03978124999999999,
+              0.12265885416666666
+            ],
+            "decreased": 0,
+            "tied": 511,
+            "increased": 1
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 0.5505208333333335,
+            "sd": 14.55852730448704,
+            "mc95": [
+              -0.7105472558504725,
+              1.8115889225171395
+            ],
+            "decreased": 260,
+            "tied": 13,
+            "increased": 239
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -1.6844401041666668,
+            "sd": 7.399708352642557,
+            "mc95": [
+              -2.325407138648812,
+              -1.0434730696845214
+            ],
+            "decreased": 114,
+            "tied": 308,
+            "increased": 90
+          },
+          "completion_if_complete_minutes": {
+            "n": 452,
+            "mean": -1.8018436578171093,
+            "sd": 7.710589678716986,
+            "mc95": [
+              -2.5126878944117093,
+              -1.0909994212225094
+            ],
+            "decreased": 112,
+            "tied": 250,
+            "increased": 90
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": -0.001953125,
+            "sd": 0.40784394888711495,
+            "mc95": [
+              -0.03728080468568738,
+              0.03337455468568738
+            ],
+            "decreased": 43,
+            "tied": 427,
+            "increased": 42
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.015625,
+            "sd": 0.5593450881101532,
+            "mc95": [
+              -0.032825796341194334,
+              0.06407579634119434
+            ],
+            "decreased": 76,
+            "tied": 352,
+            "increased": 84
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.015625,
+            "sd": 0.13901385984484718,
+            "mc95": [
+              0.003583538735537052,
+              0.027666461264462948
+            ],
+            "decreased": 1,
+            "tied": 502,
+            "increased": 9
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.1015625,
+            "sd": 0.5134564008152596,
+            "mc95": [
+              0.05708660839963677,
+              0.14603839160036322
+            ],
+            "decreased": 44,
+            "tied": 372,
+            "increased": 96
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.015625,
+            "sd": 0.13901385984484718,
+            "mc95": [
+              0.003583538735537052,
+              0.027666461264462948
+            ],
+            "decreased": 1,
+            "tied": 502,
+            "increased": 9
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 452,
+          "counts": {
+            "switch_reduction": 121,
+            "new_pending_activity_fit": 72,
+            "either": 131
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.236328125,
+            "new_pending_activity_fit": 0.140625,
+            "either": 0.255859375
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.2676991150442478,
+            "new_pending_activity_fit": 0.1592920353982301,
+            "either": 0.28982300884955753
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 452,
+          "counts": {
+            "switch_reduction": 121,
+            "new_pending_activity_fit": 72,
+            "either": 131
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.236328125,
+            "new_pending_activity_fit": 0.140625,
+            "either": 0.255859375
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.2676991150442478,
+            "new_pending_activity_fit": 0.1592920353982301,
+            "either": 0.28982300884955753
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {
+          "guarded_switch_reduction": 2026113001,
+          "switch_increase": 2026113002,
+          "fewer_goals_accepted": 2026113373
+        },
+        "point_forecast": {
+          "guarded_switch_reduction": 2026113001,
+          "switch_increase": 2026113002,
+          "fewer_goals_accepted": 2026113373
+        }
+      }
+    },
+    "independent-tight-predictable": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 4.59375,
+            "sd": 0.9146556247776415
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.05078125,
+            "sd": 2.703436852790433
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 29.55859375,
+            "sd": 2.227844687597139
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.98828125,
+            "sd": 0.10772225920023014
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9765625,
+            "sd": 0.21544451840046028
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 80.47041015625,
+            "sd": 21.291992227421296
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 63.796875,
+            "sd": 2.9855735975617694
+          },
+          "completion_if_complete_minutes": {
+            "n": 506,
+            "mean": 63.48616600790514,
+            "sd": 0.8747312595004251
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.703125,
+            "sd": 0.45732781238882075
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.703125,
+            "sd": 0.45732781238882075
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 4.59375,
+            "sd": 0.9146556247776415
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.05078125,
+            "sd": 2.703436852790433
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 29.55859375,
+            "sd": 2.227844687597139
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.98828125,
+            "sd": 0.10772225920023014
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9765625,
+            "sd": 0.21544451840046028
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 80.47041015625,
+            "sd": 21.291992227421296
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 63.796875,
+            "sd": 2.9855735975617694
+          },
+          "completion_if_complete_minutes": {
+            "n": 506,
+            "mean": 63.48616600790514,
+            "sd": 0.8747312595004251
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.703125,
+            "sd": 0.45732781238882075
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.703125,
+            "sd": 0.45732781238882075
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 4.59375,
+            "sd": 0.9146556247776415
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.05078125,
+            "sd": 2.703436852790433
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 29.55859375,
+            "sd": 2.227844687597139
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.98828125,
+            "sd": 0.10772225920023014
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.01171875,
+            "sd": 0.10772225920023014
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.9765625,
+            "sd": 0.21544451840046028
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 63.39059244791667,
+            "sd": 11.068436321411188
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 80.47041015625,
+            "sd": 21.291992227421296
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 63.796875,
+            "sd": 2.9855735975617694
+          },
+          "completion_if_complete_minutes": {
+            "n": 506,
+            "mean": 63.48616600790514,
+            "sd": 0.8747312595004251
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.703125,
+            "sd": 0.45732781238882075
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.703125,
+            "sd": 0.45732781238882075
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_if_complete_minutes": {
+            "n": 506,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 506,
+            "increased": 0
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "completion_if_complete_minutes": {
+            "n": 506,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 506,
+            "increased": 0
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 506,
+          "counts": {
+            "switch_reduction": 0,
+            "new_pending_activity_fit": 0,
+            "either": 0
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 506,
+          "counts": {
+            "switch_reduction": 0,
+            "new_pending_activity_fit": 0,
+            "either": 0
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.0,
+            "new_pending_activity_fit": 0.0,
+            "either": 0.0
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {},
+        "point_forecast": {}
+      }
+    },
+    "independent-tight-uncertain": {
+      "replicates": 512,
+      "policy_means": {
+        "batching": {
+          "switches": {
+            "n": 512,
+            "mean": 4.73046875,
+            "sd": 1.0114846265299626
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.085904947916667,
+            "sd": 6.332442036132667
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 31.394498697916667,
+            "sd": 7.490525261820837
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.826171875,
+            "sd": 0.40911650519610515
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.162109375,
+            "sd": 0.36891155786239854
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.173828125,
+            "sd": 0.40911650519610515
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.65234375,
+            "sd": 0.8182330103922103
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.65934244791667,
+            "sd": 24.507784951400563
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 69.81852213541667,
+            "sd": 23.628015840487457
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 66.3203125,
+            "sd": 12.015276377943046
+          },
+          "completion_if_complete_minutes": {
+            "n": 429,
+            "mean": 61.73892773892774,
+            "sd": 6.52578636124541
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.580078125,
+            "sd": 0.4940285232164917
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.623046875,
+            "sd": 0.485096973933433
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          }
+        },
+        "point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 4.73046875,
+            "sd": 1.0114846265299626
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.085904947916667,
+            "sd": 6.332442036132667
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 31.394498697916667,
+            "sd": 7.490525261820837
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.826171875,
+            "sd": 0.40911650519610515
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.162109375,
+            "sd": 0.36891155786239854
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.173828125,
+            "sd": 0.40911650519610515
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.65234375,
+            "sd": 0.8182330103922103
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.65934244791667,
+            "sd": 24.507784951400563
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 69.81852213541667,
+            "sd": 23.628015840487457
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 66.3203125,
+            "sd": 12.015276377943046
+          },
+          "completion_if_complete_minutes": {
+            "n": 429,
+            "mean": 61.73892773892774,
+            "sd": 6.52578636124541
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.580078125,
+            "sd": 0.4940285232164917
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.623046875,
+            "sd": 0.485096973933433
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.005859375,
+            "sd": 0.07639661003892982
+          }
+        },
+        "duration_aware": {
+          "switches": {
+            "n": 512,
+            "mean": 5.30078125,
+            "sd": 0.9627907978124066
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 29.97109375,
+            "sd": 10.440272714056809
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 34.236979166666664,
+            "sd": 11.285716069604973
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": 3.80859375,
+            "sd": 0.40360941840139114
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.1875,
+            "sd": 0.3906940985851667
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.19140625,
+            "sd": 0.40360941840139114
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": 7.6171875,
+            "sd": 0.8072188368027823
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": 71.2755859375,
+            "sd": 23.709029038101562
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": 54.81725260416667,
+            "sd": 20.960128040522473
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": 65.26575520833333,
+            "sd": 14.316197839696036
+          },
+          "completion_if_complete_minutes": {
+            "n": 416,
+            "mean": 59.55785256410256,
+            "sd": 8.842224882122611
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": 0.26171875,
+            "sd": 0.4400001945827714
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 1.0,
+            "sd": 0.0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": 0.34765625,
+            "sd": 0.47669193467803095
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0
+          }
+        }
+      },
+      "paired_differences": {
+        "duration_aware_minus_batching": {
+          "switches": {
+            "n": 512,
+            "mean": 0.5703125,
+            "sd": 1.3773885143175026,
+            "mc95": [
+              0.4510023070467097,
+              0.6896226929532904
+            ],
+            "decreased": 68,
+            "tied": 231,
+            "increased": 213
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 0.8851888020833334,
+            "sd": 8.9881895839671,
+            "mc95": [
+              0.10662660092018827,
+              1.6637510032464786
+            ],
+            "decreased": 243,
+            "tied": 138,
+            "increased": 131
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 2.84248046875,
+            "sd": 10.678492984791077,
+            "mc95": [
+              1.9175032054561534,
+              3.7674577320438463
+            ],
+            "decreased": 212,
+            "tied": 194,
+            "increased": 106
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": -0.017578125,
+            "sd": 0.29623137435565783,
+            "mc95": [
+              -0.04323785866686931,
+              0.008081608666869307
+            ],
+            "decreased": 27,
+            "tied": 467,
+            "increased": 18
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.025390625,
+            "sd": 0.27509088295423406,
+            "mc95": [
+              0.0015620929745071184,
+              0.049219157025492885
+            ],
+            "decreased": 13,
+            "tied": 473,
+            "increased": 26
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.017578125,
+            "sd": 0.29623137435565783,
+            "mc95": [
+              -0.008081608666869307,
+              0.04323785866686931
+            ],
+            "decreased": 18,
+            "tied": 467,
+            "increased": 27
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": -0.03515625,
+            "sd": 0.5924627487113157,
+            "mc95": [
+              -0.08647571733373861,
+              0.016163217333738614
+            ],
+            "decreased": 27,
+            "tied": 467,
+            "increased": 18
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": -0.3837565104166668,
+            "sd": 2.014775637291814,
+            "mc95": [
+              -0.5582775460897318,
+              -0.20923547474360185
+            ],
+            "decreased": 30,
+            "tied": 481,
+            "increased": 1
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -15.00126953125,
+            "sd": 24.382815722552575,
+            "mc95": [
+              -17.113323188125264,
+              -12.889215874374734
+            ],
+            "decreased": 375,
+            "tied": 1,
+            "increased": 136
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -1.0545572916666666,
+            "sd": 10.228519293407576,
+            "mc95": [
+              -1.9405575725152429,
+              -0.16855701081809016
+            ],
+            "decreased": 194,
+            "tied": 266,
+            "increased": 52
+          },
+          "completion_if_complete_minutes": {
+            "n": 403,
+            "mean": -2.1834574028122415,
+            "sd": 7.952321515156599,
+            "mc95": [
+              -2.959878770006761,
+              -1.4070360356177223
+            ],
+            "decreased": 181,
+            "tied": 196,
+            "increased": 26
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.318359375,
+            "sd": 0.6083364469042554,
+            "mc95": [
+              -0.37105383128899383,
+              -0.26566491871100617
+            ],
+            "decreased": 202,
+            "tied": 271,
+            "increased": 39
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": -0.275390625,
+            "sd": 0.6798323752689309,
+            "mc95": [
+              -0.33427810012129533,
+              -0.2165031498787047
+            ],
+            "decreased": 208,
+            "tied": 237,
+            "increased": 67
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "switches": {
+            "n": 512,
+            "mean": 0.5703125,
+            "sd": 1.3773885143175026,
+            "mc95": [
+              0.4510023070467097,
+              0.6896226929532904
+            ],
+            "decreased": 68,
+            "tied": 231,
+            "increased": 213
+          },
+          "longest_pending_gap_minutes": {
+            "n": 512,
+            "mean": 0.8851888020833334,
+            "sd": 8.9881895839671,
+            "mc95": [
+              0.10662660092018827,
+              1.6637510032464786
+            ],
+            "decreased": 243,
+            "tied": 138,
+            "increased": 131
+          },
+          "longest_full_gap_minutes": {
+            "n": 512,
+            "mean": 2.84248046875,
+            "sd": 10.678492984791077,
+            "mc95": [
+              1.9175032054561534,
+              3.7674577320438463
+            ],
+            "decreased": 212,
+            "tied": 194,
+            "increased": 106
+          },
+          "goals_accepted": {
+            "n": 512,
+            "mean": -0.017578125,
+            "sd": 0.29623137435565783,
+            "mc95": [
+              -0.04323785866686931,
+              0.008081608666869307
+            ],
+            "decreased": 27,
+            "tied": 467,
+            "increased": 18
+          },
+          "incomplete_run": {
+            "n": 512,
+            "mean": 0.025390625,
+            "sd": 0.27509088295423406,
+            "mc95": [
+              0.0015620929745071184,
+              0.049219157025492885
+            ],
+            "decreased": 13,
+            "tied": 473,
+            "increased": 26
+          },
+          "missed_goal_deadlines": {
+            "n": 512,
+            "mean": 0.017578125,
+            "sd": 0.29623137435565783,
+            "mc95": [
+              -0.008081608666869307,
+              0.04323785866686931
+            ],
+            "decreased": 18,
+            "tied": 467,
+            "increased": 27
+          },
+          "review_minutes": {
+            "n": 512,
+            "mean": -0.03515625,
+            "sd": 0.5924627487113157,
+            "mc95": [
+              -0.08647571733373861,
+              0.016163217333738614
+            ],
+            "decreased": 27,
+            "tied": 467,
+            "increased": 18
+          },
+          "worker_minutes": {
+            "n": 512,
+            "mean": -0.3837565104166668,
+            "sd": 2.014775637291814,
+            "mc95": [
+              -0.5582775460897318,
+              -0.20923547474360185
+            ],
+            "decreased": 30,
+            "tied": 481,
+            "increased": 1
+          },
+          "human_input_wait_task_minutes": {
+            "n": 512,
+            "mean": -15.00126953125,
+            "sd": 24.382815722552575,
+            "mc95": [
+              -17.113323188125264,
+              -12.889215874374734
+            ],
+            "decreased": 375,
+            "tied": 1,
+            "increased": 136
+          },
+          "completion_capped_minutes": {
+            "n": 512,
+            "mean": -1.0545572916666666,
+            "sd": 10.228519293407576,
+            "mc95": [
+              -1.9405575725152429,
+              -0.16855701081809016
+            ],
+            "decreased": 194,
+            "tied": 266,
+            "increased": 52
+          },
+          "completion_if_complete_minutes": {
+            "n": 403,
+            "mean": -2.1834574028122415,
+            "sd": 7.952321515156599,
+            "mc95": [
+              -2.959878770006761,
+              -1.4070360356177223
+            ],
+            "decreased": 181,
+            "tied": 196,
+            "increased": 26
+          },
+          "off_window_deliveries": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "unattended_windows": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "pending_fit_30m": {
+            "n": 512,
+            "mean": -0.318359375,
+            "sd": 0.6083364469042554,
+            "mc95": [
+              -0.37105383128899383,
+              -0.26566491871100617
+            ],
+            "decreased": 202,
+            "tied": 271,
+            "increased": 39
+          },
+          "pending_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          },
+          "full_fit_15m": {
+            "n": 512,
+            "mean": 0.0,
+            "sd": 0.0,
+            "mc95": [
+              0.0,
+              0.0
+            ],
+            "decreased": 0,
+            "tied": 512,
+            "increased": 0
+          },
+          "full_fit_30m": {
+            "n": 512,
+            "mean": -0.275390625,
+            "sd": 0.6798323752689309,
+            "mc95": [
+              -0.33427810012129533,
+              -0.2165031498787047
+            ],
+            "decreased": 208,
+            "tied": 237,
+            "increased": 67
+          },
+          "full_fit_60m": {
+            "n": 512,
+            "mean": -0.005859375,
+            "sd": 0.07639661003892982,
+            "mc95": [
+              -0.012476893724728464,
+              0.0007581437247284641
+            ],
+            "decreased": 3,
+            "tied": 509,
+            "increased": 0
+          }
+        }
+      },
+      "meaningful_gain": {
+        "duration_aware_minus_batching": {
+          "qualified_pairs": 403,
+          "counts": {
+            "switch_reduction": 49,
+            "new_pending_activity_fit": 21,
+            "either": 49
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.095703125,
+            "new_pending_activity_fit": 0.041015625,
+            "either": 0.095703125
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.12158808933002481,
+            "new_pending_activity_fit": 0.052109181141439205,
+            "either": 0.12158808933002481
+          }
+        },
+        "duration_aware_minus_point_forecast": {
+          "qualified_pairs": 403,
+          "counts": {
+            "switch_reduction": 49,
+            "new_pending_activity_fit": 21,
+            "either": 49
+          },
+          "fraction_of_all": {
+            "switch_reduction": 0.095703125,
+            "new_pending_activity_fit": 0.041015625,
+            "either": 0.095703125
+          },
+          "fraction_of_qualified": {
+            "switch_reduction": 0.12158808933002481,
+            "new_pending_activity_fit": 0.052109181141439205,
+            "either": 0.12158808933002481
+          }
+        }
+      },
+      "example_seeds": {
+        "batching": {
+          "switch_increase": 2026113003,
+          "guarded_switch_reduction": 2026113004,
+          "fewer_goals_accepted": 2026113023
+        },
+        "point_forecast": {
+          "switch_increase": 2026113003,
+          "guarded_switch_reduction": 2026113004,
+          "fewer_goals_accepted": 2026113023
+        }
+      }
+    }
+  },
+  "selections_sha256": "54e24f8676534de8f8326f8e6b7654a72d6afb447c313831a2d04d5aa3509a28"
+}
