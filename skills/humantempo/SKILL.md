@@ -1,6 +1,6 @@
 ---
 name: humantempo
-description: Coordinate work that needs human review around agreed windows or suggest windows around activities. Use to plan decisions, maintain an agenda, protect hard stops, and resume interrupted work. Works for one conversation or for multiple workers when the host supports them.
+description: Coordinate review windows and decisions for AI-assisted work. Plan around personal activities, protect hard stops, resume with a live agenda or chat cue, and handle optional Slack replies when authorized.
 license: MIT
 ---
 
@@ -60,17 +60,34 @@ If execution is turn-only, say once that the note and last picture are retrievab
 and a fresh view will be produced on return. Coordinator wake-ups and notifications
 to the person are separate capabilities. Do not invent either.
 
+At kickoff, make two independent options available in the same planning turn:
+an optional first step for leaving work, and exceptions to quiet time. Reuse
+stated choices. Default to no personal cue and **protected** (no alerts). Never
+require a reply just to decline. If exceptions or a trial are requested, read
+[the interruption policy](references/exceptions.md) before enabling them.
+For two-way Slack, prefer [native Slack MCP](references/slack-mcp.md) with
+a separate sender account. Use the [local bridge](references/slack-replies.md)
+only if explicitly selected. The native Slack route checks verified thread replies and
+new messages in the designated private channel when the host supports both. Match the person's
+meaning to open questions, even when several are pending. The optional bridge
+remains thread-only. Confirm the permitted gaps, channel and criteria with
+the person. Show the policy beside the schedule and record it for this
+assignment only. A configured channel alone
+grants no permission. Missing instructions or uncertain boundaries mean hold.
+
 ## Picture first at every review
 
 Refresh from available reports, artifacts, checks, decisions, and latest
-availability before responding. The first visible content at every review must
-be the updated timeline, including an early return, shortened or added window,
+availability before responding. Open each review with the updated timeline
+in chat, including an early return or a shortened or added window,
 later unscheduled return, or nothing ready. Do not precede it with a prose recap.
 Use a reliable host clock for a visible dated **as of** time and **now** marker,
 stating the zone. Label supplied scenario time as such. If time is unavailable,
 say **time unknown**, omit a fabricated now marker, and show the latest observation.
 A supported wake-up can prepare a view ahead of time; a turn-only host refreshes
 on return. Do not claim the refreshed view existed before that turn.
+The live agenda has a short status line above the picture. At departure,
+replace that line with the handoff described under **Close each review**.
 
 Before drawing an inline timeline, open [the bundled layout reference](assets/timeline-reference.png)
 from this skill's directory if the host can inspect images. Follow its layout
@@ -163,7 +180,7 @@ for the person testing the host. Where a persistent view is
 unavailable, show the same agenda in chat.
 
 At every review, including early returns, refresh the agenda. Put a dated **as of**
-time and **Next action** with its target or preview link near the top, beside the
+time and **Next action** with its target or preview link directly above the
 current timeline. Use a clickable link when the host and target support it. On
 a turn-only host, show when it was last checked and refresh
 on the next turn. Use exactly the three headings below in order. An empty section
@@ -232,6 +249,24 @@ When a new task arrives, refresh expected readiness and any shared review
 queue within the agreed windows and protected activities. If it would displace
 agreed work or require another window, surface that tradeoff without moving time.
 
+Before proposing a visit beyond the agreed plan, show the cumulative cost
+once, alongside the option to stop. Count actual visits since kickoff,
+including the current visit if underway. Count a moved visit once. Keep
+phone exchanges separate. Give the proposed time and extra minutes, what
+the visit could change, and what would wait safely if the person stopped.
+If a time budget was agreed, show what remains when known. Distinguish
+elapsed visit spans from hands-on minutes. Never infer a budget overrun
+from timestamps alone. For example:
+
+> Four reviews so far. A fifth around 9:10 would take about five minutes
+> and could let you approve the fix tonight. You can also leave the draft
+> for tomorrow. No deadline is at risk.
+
+Permission to continue work does not book a visit. Confirm extra human
+time separately. When the person chooses a fix without choosing its timing,
+retain the existing schedule and leave any additional visit unscheduled.
+Never offer a visit that conflicts with a hard stop or protected time.
+
 ## Suggest windows around activities
 
 Use this entry point when the person asks for review times and supplies activities
@@ -249,11 +284,14 @@ benefit. If the durations conflict, identify the conflict and offer a feasible
 relaxation for the person to choose. Leave unallocated time to the person.
 
 Lead with the usual timeline and a short activity caption. Give one provisional
-schedule with exact local times for uninterrupted activities and review windows,
+schedule with exact local times for protected intervals and review windows,
 likely ready decisions, and gating assumptions. Ask for acceptance or changes in
 one reply. Record the windows as confirmed on acceptance or when the person has
 delegated the scheduling choice. Proposing windows grants no new task authority
 and creates no calendar event or notification. Continue already-authorized work.
+Reserve the full requested duration while leaving the activity itself flexible
+unless the person wants an exact appointment. A change of mind or voluntary
+early return is not a failure. Use a neutral label for private time.
 
 If readiness slips, first adapt work within the confirmed plan. Use a later
 confirmed slot if useful. Preserve activities and show what now fits, what is
@@ -325,6 +363,7 @@ Keep these fields current, using short sections or a table as appropriate.
 - Dated review windows with time zone, status (proposed, confirmed, missed,
   completed, or retired), and any flexible end or protected block. Keep original
   and explicitly revised ends separately. Record actual departure when known.
+  Track visits so far, which were added, and any agreed human time budget.
 - Open decisions with stable question IDs, the blocked work, options,
   recommendation, consequence, and evidence links. Merge repeated reports of the
   same underlying question into one entry, retaining affected workers/tasks.
@@ -354,11 +393,47 @@ picture and make the next valid action or choice easy to find in the agenda.
 Carry unresolved questions forward and retire expired windows. Ask for new timing
 only when it matters. Update availability without losing decisions or evidence.
 
+## Close each review, including kickoff
+
+As soon as the last current human action is done, deferred or cannot fit,
+or the person leaves, replace **Next action** directly above the live
+timeline. Do this after kickoff and every review, without waiting for a
+sign-off. Make the stopping point and next agreed return the first bold
+line. Show what can proceed, what waits and the current contact policy.
+If no visit is booked, say so. Keep the first step on return and its
+fallback under **What fits in this window**. Keep the three existing
+agenda headings. If the agenda is unavailable, show the handoff in chat.
+
+If the person opted into a first-step cue, place one short invitation in
+that same block. Leave the answer private. For example:
+
+> **You're done for now. Next review at 7 PM Pacific.**
+>
+> Checks continue. Approvals wait for you. I'll keep this interval quiet.
+>
+> If helpful, finish privately: “When I close the agenda, I’ll ___.”
+
+Omit the last line if declined or not requested. Never put personal
+activity details in shared records. Require no reply, proof or reminder.
+Keep this block visible as workers report progress. Update its facts in
+place. Queue later choices below the picture without turning them into
+requests to come back. Restore **Next action** when the person returns.
+If an early review displaced an activity, preserve the requested duration
+and show the revised plan. Keep uncertain intervals quiet until confirmed.
+When supported by evidence, say how soon another visit might help. Label
+estimates and respect host limits. Never make leaving depend on another
+approval or the end of a test.
+
 ## Work while the person is away
 
 Prepare each question as a concise choice, recommendation with reason, consequence,
-and evidence. Save it to the agenda. Continue authorized independent work and check
-its result. Keep routine status chatter out of the conversation while the person
+and evidence. Save it to the agenda. For an opted-in trial or exception policy,
+evaluate plausible interruptions on new evidence before pausing. Follow
+[the interruption policy](references/exceptions.md), including decisions to hold.
+Only the coordinator may alert. If the native Slack route and same-session
+scheduling are verified, follow the [reply checks](references/slack-mcp.md#check-every-five-minutes-only-while-a-question-is-open)
+while a sent question remains open. Continue authorized independent work and
+check its result. Keep routine status chatter out of the conversation while the person
 is away. If all remaining work is blocked, save a clear resumption point and pause.
 Do not spin, sleep until the window, or promise unattended execution the host cannot
 provide. When the assignment is complete, retire its availability.
@@ -379,11 +454,22 @@ items and state the visibility limit rather than inventing worker messages.
 
 ## Deliver one review and resume
 
-At the person's return, refresh the note and live agenda against current evidence.
+At the person's return, retire pending Slack checks before reviewing unresolved
+choices. A phone reply alone does not mean the person has returned to work.
+Refresh the note and live agenda against current evidence.
 Lead the review with the picture and the next valid action. Ask once per unresolved
 choice through the coordinator. Reuse prepared material and distinguish anything
 added after the return. Record answers, resume affected work, and verify results.
 For workers, distinguish an answer saved locally from confirmed delivery.
+
+For an exploratory trial, after the picture and time-critical decisions, offer
+one optional debrief inside the review. Ask what helped or hindered starting,
+whether time felt like their own, and whether having an alert option reduced
+checking or made it harder to relax. Review sent and held candidates against
+the person's judgment. For phone decisions, ask whether they could continue
+the activity and how much time it took to resume. Include the number of reply
+checks in the trial note. Skip repeated or unanswered prompts. Do not infer the
+person's experience from a gap in messages.
 
 The portable fallback is an agenda ready to retrieve in this conversation. If the
 person wants a reminder and a verified native facility exists, use it within the

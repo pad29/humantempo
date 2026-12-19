@@ -46,3 +46,26 @@ when the host has no inline image support.
 
 For feedback, [open an issue](https://github.com/pad29/humantempo/issues) with
 your host and version, the expected and actual behavior, and a fictional example.
+
+## Optional Slack replies
+
+Start with the usual review plan. To opt in, agree on a dedicated private
+channel, who sends and who may answer, and which decisions qualify during
+which times. The default is quiet time. A host with Slack sending, thread and
+channel reads, and same-session scheduling can follow the
+[native Slack workflow](skills/humantempo/references/slack-mcp.md). It checks
+for replies only while an authorized question is open. Replies can go in
+the original thread or in the designated channel.
+
+Example request to give the coordinator once your route is ready:
+
+> Keep my time protected until 3 PM Central. From 3 to 3:30, you may send
+> one high-value question in our agreed private Slack channel if it meets
+> the interruption criteria. I'll answer there if convenient. Otherwise,
+> save it for our next review at 4 PM.
+
+For a personal Windows setup with Agent Orchestrator, the optional
+[local bridge](skills/humantempo/references/slack-replies.md#personal-windows-setup)
+handles replies in the original thread. The
+[one-way webhook](skills/humantempo/references/exceptions.md#optional-one-way-windows-slack-webhook)
+can send alerts with answers handled in your coordinator session.
