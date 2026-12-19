@@ -1,8 +1,9 @@
 # Try HumanTempo
 
-HumanTempo coordinates reviews around your availability. Use the same skill
-folder with a host that supports the Agent Skills format. Its instructions
-use the facilities the host actually offers.
+HumanTempo coordinates reviews around your availability.
+[Download the skill ZIP](https://github.com/pad29/humantempo/releases/latest/download/humantempo-skill.zip)
+or copy the `skills/humantempo/` folder from this repository. The same folder
+works with hosts that support the Agent Skills format.
 
 | Host | Install and invoke |
 |---|---|
@@ -43,7 +44,5 @@ timelines in Agent Orchestrator. Those observations cover those configurations.
 Check installation and the agenda on your own host. A text timeline is usable
 when the host has no inline image support.
 
-Tell the person who gave you the package whether the next step was clear
-without coaching. Include host/version, installation or refresh friction,
-stale images, requests for help, and where you stopped. Keep project details
-and transcripts private.
+For feedback, [open an issue](https://github.com/pad29/humantempo/issues) with
+your host and version, the expected and actual behavior, and a fictional example.

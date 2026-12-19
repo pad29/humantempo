@@ -1,33 +1,20 @@
 # HumanTempo
 
-HumanTempo studies how to coordinate AI work around human availability. This
-repository pairs a live coordinator skill with a discrete-event simulator.
-The skill guides how a host presents work, waits for decisions, and resumes.
-The simulator evaluates scheduling policies on synthetic tasks under explicit
-assumptions. The skill runs independently of the simulator.
+HumanTempo helps you fit AI work and review around your availability. Give it
+your review windows or the time you want to protect. It shows what needs your
+input, what can proceed and where to resume.
 
-## Try the skill
+[Download the skill ZIP](https://github.com/pad29/humantempo/releases/latest/download/humantempo-skill.zip) · [Installation and walkthrough](TRY-THE-SKILL.md)
 
-Install the `skills/humantempo/` folder in a host that supports Agent Skills, or
-use its instructions in an ordinary chat. Use the fictional two-task exercise
-to see how the next action changes.
-[Download the skill ZIP](https://github.com/pad29/humantempo/releases/download/v0.1.0/humantempo-skill-0.1.0.zip)
-· [Skill setup, prompt, and removal](TRY-THE-SKILL.md)
+## Get started
 
-## Reproduce the paper
+1. Extract the ZIP and install the `humantempo/` folder using the instructions
+   for your host. The same guide covers Claude Code, Codex, eligible ChatGPT
+   workspaces and ordinary chat.
+2. Give HumanTempo a task and a review window with a hard stop. Ask for a
+   timeline, the next decision you need to make and a short resume cue.
+3. When you return, ask HumanTempo to refresh the agenda and tell you what
+   needs your input now.
 
-Start with the editable two-task scenario. Then run the four frozen studies
-and generate Figure 1. The simulator needs Python and SimPy and runs without
-AI accounts or credentials. The [artifact index](ARTIFACTS.md) maps the outputs
-to the manuscript and explains the evidence behind them.
-[Download the reproduction ZIP](https://github.com/pad29/humantempo/releases/download/v0.1.0/humantempo-reproduction-0.1.0.zip)
-· [Simulator quickstart and frozen run](REPRODUCE.md)
-
-Use the [citation metadata](CITATION.cff) to cite this source version.
-The project-authored code, skill instructions, and original graphics use the
-[MIT license](LICENSE). See the [third-party notices](THIRD_PARTY_NOTICES.md)
-for upstream data provenance and terms.
-
-For feedback, [open an issue](https://github.com/pad29/humantempo/issues).
-Include the command or skill host and version, expected and actual behavior,
-and a synthetic example.
+The [walkthrough](TRY-THE-SKILL.md) includes a fictional exercise you can try.
+[MIT license](LICENSE) · [Give feedback](https://github.com/pad29/humantempo/issues)
