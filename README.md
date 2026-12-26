@@ -6,6 +6,8 @@ input, what can proceed and where to resume.
 
 [Download the skill ZIP](https://github.com/pad29/humantempo/releases/latest/download/humantempo-skill.zip) · [Installation and walkthrough](TRY-THE-SKILL.md)
 
+![HumanTempo timeline showing agent work, possible decisions, and review windows around a walk, guitar practice, and dinner](assets/humantempo-timeline-screenshot.png)
+
 HumanTempo can use Slack for replies to time-sensitive decisions when you opt
 in and the coordinator can send and check replies on your chosen route.
 [Slack setup](TRY-THE-SKILL.md#optional-slack-replies)
