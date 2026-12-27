@@ -7,6 +7,11 @@ the [local bridge](slack-replies.md) or the one-way webhook below only
 when the person selects that option. Keep native approval requirements.
 Never infer permission from silence. Use only the selected route.
 
+If the person explicitly allows [one extra request for the session](one-request.md),
+follow that rule in place of the ordinary modes below. It permits only
+separately approved offers to stay and native Slack questions. A limit on
+messages in a single gap does not select the session-wide rule.
+
 ## Agree once
 
 After the opening picture, confirm the next review, protected periods, channel
