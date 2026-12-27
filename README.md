@@ -8,9 +8,11 @@ input, what can proceed and where to resume.
 
 ![HumanTempo timeline showing agent work, possible decisions, and review windows around a walk, guitar practice, and dinner](assets/humantempo-timeline-screenshot.png)
 
-HumanTempo can use Slack for replies to time-sensitive decisions when you opt
-in and the coordinator can send and check replies on your chosen route.
-[Slack setup](TRY-THE-SKILL.md#optional-slack-replies)
+By default, questions wait for your next review. You can allow
+[one extra request](TRY-THE-SKILL.md#one-extra-request) for the whole
+session if a quick decision would help you meet a deadline. You can allow
+an offer to stay a few minutes, a [Slack question](TRY-THE-SKILL.md#optional-slack-replies),
+or both. Even with both options enabled, the coordinator can ask only once.
 
 ## Get started
 

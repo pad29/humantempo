@@ -30,6 +30,14 @@ cannot be inferred. If clock information is unavailable, say so and ask only wha
 is needed. Do not invent the current time or silently roll an expired window to
 tomorrow. Windows apply only to this assignment unless the person says otherwise.
 
+State what counts as success beside the plan. Distinguish required tasks,
+interchangeable choices (such as any two of three) and optional work. If a
+proposed substitution changes a requirement, flag it in the same confirmation.
+For example, “The large fix still needs a design decision. The smaller one
+is more likely to ship today. Would you accept that tradeoff?” Keep the
+original target until the person agrees. Record the change and use the confirmed target for
+planning, interruptions and reporting. Reuse choices already authorized.
+
 Identify the choices that need human judgment, the work each choice blocks, and
 the evidence that would make it answerable. Order the authorized work so that
 options and a recommendation can be prepared early. Separate genuinely independent
@@ -65,6 +73,10 @@ an optional first step for leaving work, and exceptions to quiet time. Reuse
 stated choices. Default to no personal cue and **protected** (no alerts). Never
 require a reply just to decline. If exceptions or a trial are requested, read
 [the interruption policy](references/exceptions.md) before enabling them.
+If the person allows [one extra request for the session](references/one-request.md),
+agree on the milestone and permitted options. An offer to stay and a Slack
+question draw on the same single allowance. Show its status in the agenda.
+If the instructions for a requested option are missing, keep that option off.
 For two-way Slack, prefer [native Slack MCP](references/slack-mcp.md) with
 a separate sender account. Use the [local bridge](references/slack-replies.md)
 only if explicitly selected. The native Slack route checks verified thread replies and
@@ -74,6 +86,9 @@ remains thread-only. Confirm the permitted gaps, channel and criteria with
 the person. Show the policy beside the schedule and record it for this
 assignment only. A configured channel alone
 grants no permission. Missing instructions or uncertain boundaries mean hold.
+For native Slack, explain once that people have **up to 30 minutes** to reply.
+Show the actual cutoff in each message. Honor any minimum reply time the
+person sets, without adding a required kickoff question.
 
 ## Picture first at every review
 
@@ -237,6 +252,8 @@ carry it forward. Readiness and a past voluntary extension do not justify asking
 to extend a hard stop. Continue eligible independent work within existing authority.
 
 Near an explicitly flexible end, show a meaningful stop/continue choice once.
+Under the one-request rule, an unsolicited offer to continue must qualify
+and spend the shared allowance. Otherwise show only the stopping plan.
 For stopping, say what is saved, which independent work continues, and what will
 be waiting at the next visit. For continuing, give the extra time range, the
 action it buys, and whether it could retire a later visit or displace an activity.
@@ -250,7 +267,9 @@ queue within the agreed windows and protected activities. If it would displace
 agreed work or require another window, surface that tradeoff without moving time.
 
 Before proposing a visit beyond the agreed plan, show the cumulative cost
-once, alongside the option to stop. Count actual visits since kickoff,
+once, alongside the option to stop. Under the one-request rule, discuss adding
+a visit when the person asks to revisit availability. Otherwise show any
+unbooked work as unscheduled. Count actual visits since kickoff,
 including the current visit if underway. Count a moved visit once. Keep
 phone exchanges separate. Give the proposed time and extra minutes, what
 the visit could change, and what would wait safely if the person stopped.
@@ -421,10 +440,29 @@ requests to come back. Restore **Next action** when the person returns.
 If an early review displaced an activity, preserve the requested duration
 and show the revised plan. Keep uncertain intervals quiet until confirmed.
 When supported by evidence, say how soon another visit might help. Label
-estimates and respect host limits. Never make leaving depend on another
-approval or the end of a test.
+estimates and respect host limits. Under the one-request rule, discuss an added
+visit when the person asks to revisit availability. Never make leaving depend
+on another approval or the end of a test.
 
 ## Work while the person is away
+
+For each confirmed review needing human input, schedule one private check
+for its exact end if authorized and supported, even with idle workers. For
+10:00–10:30, verify the host's scheduled time is 10:30 on the agreed date
+and time zone. Save the window, verified time and handle. Reuse on restart.
+On arrival, cancellation, rescheduling or completion, retire the old check.
+Cover any replacement window separately.
+
+On wake, reload the current window and attendance. Ignore stale or duplicate
+events. An early wake or preparation check cannot establish a missed visit.
+If still unattended before the end, keep or restore the single end check.
+If the host cannot cover the end, record the gap. If the window has ended
+unused, reassess held decisions once against remaining visits and current
+permissions, record the result and retire the check.
+A missed visit alone never authorizes a reminder, extra request or renewed allowance.
+Do not read Slack for attendance. If the check cannot run or attendance is
+uncertain, log the gap and reconcile on the next turn. Distinguish a decision
+to wait from a period the coordinator never evaluated.
 
 Prepare each question as a concise choice, recommendation with reason, consequence,
 and evidence. Save it to the agenda. For an opted-in trial or exception policy,

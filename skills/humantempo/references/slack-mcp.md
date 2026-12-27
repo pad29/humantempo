@@ -25,11 +25,22 @@ agreed interruption criteria and attempt budget. Account for context recovery,
 up to five minutes to detect an answer and time to relay and act on it.
 If an optional opportunity depends on an instant reply, defer it.
 
-Use the full **30-minute reply window** when available. End earlier if
+Allow **up to 30 minutes** from posting for a reply. End earlier if
 permission expires, protected time or a review starts, or an answer would
-no longer help. Choose the last feasible five-minute check that leaves time
-to act. If even the first check cannot fit, hold. Never imply the person
-must watch the phone. For an actual urgent risk, give the real deadline.
+no longer help. Work back through the remaining work, relay and both reads.
+Set the local reply cutoff no later than the start of the last feasible
+five-minute check. Before committing the attempt, compare time from posting
+to that cutoff with any **minimum reply time** the person specified. If it
+falls short, or even the first check cannot fit, hold without spending a
+request. Never promise 30 minutes or rely on an immediate reply. For an
+actual urgent risk, give the real deadline.
+
+The minimum is time the person must be free to take. They might reply much
+sooner. For a proposed 10:10 send and a 10:30 review, the 10:30 check is
+already outside the gap. Even if both reads and relay fit at 10:25, that
+offers at most 15 minutes. A 20-minute minimum rules out sending. A
+15-minute minimum fits if the full interval is available. Recalculate
+before sending if the proposed time has slipped.
 
 Post once in the agreed channel (for example, slack_send_message). Mention
 the person by ID. Include a short decision ID for each choice, options, a
